@@ -1,0 +1,67 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<title>Transaction stream - generation 0</title><style>
+:root { --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --bg:#ffffff;
+        --accent:#b45309; --ok:#047857; --bad:#b91c1c; --warn:#a16207; }
+* { box-sizing:border-box; }
+body { margin:0; padding:32px 40px 40px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--ink); background:var(--bg); font-size:15px; line-height:1.45; }
+h1 { font-size:26px; margin:0 0 4px; letter-spacing:-0.01em; }
+h2 { font-size:19px; margin:26px 0 8px; }
+.sub { color:var(--muted); font-size:13.5px; margin:0 0 20px; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); }
+th { font-size:12px; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); font-weight:600; }
+td.num, th.num { text-align:right; }
+.chip { display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:600; }
+.block { background:#fee2e2; color:var(--bad); }
+.escalate { background:#fef3c7; color:var(--warn); }
+.approve { background:#d1fae5; color:var(--ok); }
+.fraud { color:var(--bad); font-weight:600; }
+.legit { color:var(--muted); }
+.mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; }
+.card { border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.kpi { font-size:28px; font-weight:650; letter-spacing:-0.02em; }
+.kpi small { display:block; font-size:12px; font-weight:500; color:var(--muted); letter-spacing:0; margin-top:2px; }
+.tag { font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+.note { font-size:12.5px; color:var(--muted); }
+.warnbox { border-left:3px solid var(--accent); padding:10px 14px; background:#fffbeb; font-size:13.5px; }
+.tree { display:flex; flex-direction:column; gap:10px; }
+.row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.node { border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:13px; background:#fff; }
+.node.gen0 { border-color:#94a3b8; background:#f8fafc; }
+.node.win { border-color:var(--ok); background:#ecfdf5; }
+.node.dead { border-style:dashed; color:var(--muted); }
+.node.fossil { border-style:dotted; border-color:var(--accent); color:var(--accent); cursor:pointer; }
+.arrow { color:var(--muted); }
+.panel { border:1px solid var(--accent); border-radius:10px; padding:14px 16px; background:#fffbeb; margin-top:14px; }
+button { font:inherit; padding:7px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+.footer { margin-top:26px; font-size:12px; color:var(--muted); }
+</style></head><body>
+<h1>Transaction stream - generation 0</h1><p class="sub">Element 1, baseline - the parent genome on the same rows and the same memory.</p>
+<div class="card"><h2 style="margin-top:0">Transaction stream - parent (gen0) decisions (month 6)</h2>
+<p class="note">Each row is one application; the last column is what actually happened, known only afterwards. Rows shown: the first cases in file order where this genome and the other one disagree (5 fraud, 6 legitimate shown) plus 4 fraud and 4 legitimate cases where they agree. On month 6 they disagree on 288 of 9000 rows: 283 legitimate and 5 fraud. Highlighted rows are the ones that differ.</p>
+<table><tr><th>#</th><th>housing</th><th>device</th><th>payment</th><th class="num">credit risk</th><th class="num">score</th><th class="num">memory boost</th><th>fired rules</th><th>decision</th><th>outcome</th><th>other genome</th></tr>
+<tr style="background:#fffbeb"><td class="num">1</td><td class="mono">BA</td><td class="mono">windows</td><td class="mono">AA</td><td class="num">226</td><td class="num">0.495</td><td class="num">-</td><td class="mono">r12_housing_ba_no_keepalive</td><td><span class="chip approve">APPROVE</span></td><td><span class="fraud">fraud</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">2</td><td class="mono">BA</td><td class="mono">windows</td><td class="mono">AC</td><td class="num">121</td><td class="num">0.900</td><td class="num">+0.18</td><td class="mono">r08_housing_ba_low_similarity, r11_housing_ba_paytype_ac, r12_housing_ba_no_keepalive</td><td><span class="chip block">BLOCK</span></td><td><span class="fraud">fraud</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">3</td><td class="mono">BA</td><td class="mono">windows</td><td class="mono">AC</td><td class="num">207</td><td class="num">0.900</td><td class="num">+0.18</td><td class="mono">r08_housing_ba_low_similarity, r11_housing_ba_paytype_ac, r12_housing_ba_no_keepalive</td><td><span class="chip block">BLOCK</span></td><td><span class="fraud">fraud</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">4</td><td class="mono">BA</td><td class="mono">windows</td><td class="mono">AC</td><td class="num">116</td><td class="num">0.900</td><td class="num">+0.18</td><td class="mono">r08_housing_ba_low_similarity, r11_housing_ba_paytype_ac, r12_housing_ba_no_keepalive</td><td><span class="chip block">BLOCK</span></td><td><span class="fraud">fraud</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">5</td><td class="mono">BC</td><td class="mono">windows</td><td class="mono">AA</td><td class="num">308</td><td class="num">0.897</td><td class="num">-</td><td class="mono">r03_windows_high_risk, r04_no_keepalive_high_risk, r10_no_other_cards_high_risk</td><td><span class="chip block">BLOCK</span></td><td><span class="fraud">fraud</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">6</td><td class="mono">BD</td><td class="mono">linux</td><td class="mono">AA</td><td class="num">261</td><td class="num">0.760</td><td class="num">-</td><td class="mono">r09_home_invalid_high_risk, r10_no_other_cards_high_risk</td><td><span class="chip escalate">ESCALATE</span></td><td><span class="legit">legit</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">7</td><td class="mono">BA</td><td class="mono">other</td><td class="mono">AB</td><td class="num">279</td><td class="num">0.947</td><td class="num">-</td><td class="mono">r04_no_keepalive_high_risk, r05_housing_ba_high_risk, r09_home_invalid_high_risk, r12_housing_ba_no_keepalive</td><td><span class="chip block">BLOCK</span></td><td><span class="legit">legit</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">8</td><td class="mono">BA</td><td class="mono">linux</td><td class="mono">AD</td><td class="num">232</td><td class="num">0.495</td><td class="num">-</td><td class="mono">r12_housing_ba_no_keepalive</td><td><span class="chip approve">APPROVE</span></td><td><span class="legit">legit</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">9</td><td class="mono">BC</td><td class="mono">other</td><td class="mono">AA</td><td class="num">266</td><td class="num">0.760</td><td class="num">-</td><td class="mono">r09_home_invalid_high_risk, r10_no_other_cards_high_risk</td><td><span class="chip escalate">ESCALATE</span></td><td><span class="legit">legit</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">10</td><td class="mono">BE</td><td class="mono">other</td><td class="mono">AA</td><td class="num">253</td><td class="num">0.774</td><td class="num">-</td><td class="mono">r04_no_keepalive_high_risk, r09_home_invalid_high_risk</td><td><span class="chip escalate">ESCALATE</span></td><td><span class="legit">legit</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr style="background:#fffbeb"><td class="num">11</td><td class="mono">BA</td><td class="mono">other</td><td class="mono">AB</td><td class="num">227</td><td class="num">0.495</td><td class="num">-</td><td class="mono">r12_housing_ba_no_keepalive</td><td><span class="chip approve">APPROVE</span></td><td><span class="legit">legit</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr><td class="num">12</td><td class="mono">BC</td><td class="mono">other</td><td class="mono">AC</td><td class="num">46</td><td class="num">0.000</td><td class="num">-</td><td class="mono">-</td><td><span class="chip approve">APPROVE</span></td><td><span class="fraud">fraud</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr><td class="num">13</td><td class="mono">BA</td><td class="mono">windows</td><td class="mono">AC</td><td class="num">257</td><td class="num">0.998</td><td class="num">+0.18</td><td class="mono">r03_windows_high_risk, r04_no_keepalive_high_risk, r05_housing_ba_high_risk, r06_paytype_ac_high_risk, r07_no_bank_history_high_risk, r10_no_other_cards_high_risk, r11_housing_ba_paytype_ac, r12_housing_ba_no_keepalive</td><td><span class="chip block">BLOCK</span></td><td><span class="fraud">fraud</span></td><td><span class="chip block">BLOCK</span></td></tr>
+<tr><td class="num">14</td><td class="mono">BE</td><td class="mono">windows</td><td class="mono">AA</td><td class="num">76</td><td class="num">0.000</td><td class="num">-</td><td class="mono">-</td><td><span class="chip approve">APPROVE</span></td><td><span class="fraud">fraud</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr><td class="num">15</td><td class="mono">BA</td><td class="mono">windows</td><td class="mono">AB</td><td class="num">225</td><td class="num">0.586</td><td class="num">+0.18</td><td class="mono">r12_housing_ba_no_keepalive</td><td><span class="chip escalate">ESCALATE</span></td><td><span class="fraud">fraud</span></td><td><span class="chip escalate">ESCALATE</span></td></tr>
+<tr><td class="num">16</td><td class="mono">BB</td><td class="mono">linux</td><td class="mono">AD</td><td class="num">91</td><td class="num">0.000</td><td class="num">-</td><td class="mono">-</td><td><span class="chip approve">APPROVE</span></td><td><span class="legit">legit</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr><td class="num">17</td><td class="mono">BB</td><td class="mono">other</td><td class="mono">AB</td><td class="num">100</td><td class="num">0.000</td><td class="num">-</td><td class="mono">-</td><td><span class="chip approve">APPROVE</span></td><td><span class="legit">legit</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr><td class="num">18</td><td class="mono">BE</td><td class="mono">other</td><td class="mono">AC</td><td class="num">113</td><td class="num">0.000</td><td class="num">-</td><td class="mono">-</td><td><span class="chip approve">APPROVE</span></td><td><span class="legit">legit</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+<tr><td class="num">19</td><td class="mono">BC</td><td class="mono">x11</td><td class="mono">AB</td><td class="num">100</td><td class="num">0.000</td><td class="num">-</td><td class="mono">-</td><td><span class="chip approve">APPROVE</span></td><td><span class="legit">legit</span></td><td><span class="chip approve">APPROVE</span></td></tr>
+</table></div>
+<div class="footer">Mitosis · Archil Holiday Hackathon · data dari run Archil (lihat results/)</div>
+<script></script></body></html>

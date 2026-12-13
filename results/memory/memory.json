@@ -1,0 +1,715 @@
+{
+ "built_from": "warmup months 0-3",
+ "cases_flagged": 1996,
+ "cases_seen": 28000,
+ "patterns": {
+  "BA|linux|AA|0|0": {
+   "frauds": 0,
+   "seen": 32
+  },
+  "BA|linux|AA|0|1": {
+   "frauds": 0,
+   "seen": 7
+  },
+  "BA|linux|AA|1|0": {
+   "frauds": 0,
+   "seen": 12
+  },
+  "BA|linux|AA|1|1": {
+   "frauds": 1,
+   "seen": 7
+  },
+  "BA|linux|AB|0|0": {
+   "frauds": 4,
+   "seen": 56
+  },
+  "BA|linux|AB|0|1": {
+   "frauds": 0,
+   "seen": 10
+  },
+  "BA|linux|AB|1|0": {
+   "frauds": 0,
+   "seen": 32
+  },
+  "BA|linux|AB|1|1": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BA|linux|AC|0|0": {
+   "frauds": 5,
+   "seen": 126
+  },
+  "BA|linux|AC|0|1": {
+   "frauds": 0,
+   "seen": 8
+  },
+  "BA|linux|AC|1|0": {
+   "frauds": 0,
+   "seen": 27
+  },
+  "BA|linux|AC|1|1": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BA|linux|AD|0|0": {
+   "frauds": 0,
+   "seen": 14
+  },
+  "BA|linux|AD|0|1": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BA|linux|AD|1|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BA|linux|AD|1|1": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BA|macintosh|AA|0|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BA|macintosh|AA|0|1": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BA|macintosh|AA|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|macintosh|AA|1|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BA|macintosh|AB|0|0": {
+   "frauds": 0,
+   "seen": 9
+  },
+  "BA|macintosh|AB|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BA|macintosh|AB|1|0": {
+   "frauds": 0,
+   "seen": 7
+  },
+  "BA|macintosh|AB|1|1": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|macintosh|AC|0|0": {
+   "frauds": 4,
+   "seen": 43
+  },
+  "BA|macintosh|AC|0|1": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|macintosh|AC|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|macintosh|AC|1|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BA|macintosh|AD|0|0": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BA|macintosh|AD|1|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BA|other|AA|0|0": {
+   "frauds": 1,
+   "seen": 40
+  },
+  "BA|other|AA|0|1": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BA|other|AA|1|0": {
+   "frauds": 0,
+   "seen": 22
+  },
+  "BA|other|AA|1|1": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BA|other|AB|0|0": {
+   "frauds": 1,
+   "seen": 41
+  },
+  "BA|other|AB|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BA|other|AB|1|0": {
+   "frauds": 0,
+   "seen": 42
+  },
+  "BA|other|AB|1|1": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BA|other|AC|0|0": {
+   "frauds": 12,
+   "seen": 162
+  },
+  "BA|other|AC|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BA|other|AC|1|0": {
+   "frauds": 1,
+   "seen": 31
+  },
+  "BA|other|AC|1|1": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|other|AD|0|0": {
+   "frauds": 0,
+   "seen": 7
+  },
+  "BA|other|AD|0|1": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|other|AD|1|0": {
+   "frauds": 1,
+   "seen": 17
+  },
+  "BA|other|AD|1|1": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|windows|AA|0|0": {
+   "frauds": 0,
+   "seen": 32
+  },
+  "BA|windows|AA|0|1": {
+   "frauds": 0,
+   "seen": 7
+  },
+  "BA|windows|AA|1|0": {
+   "frauds": 2,
+   "seen": 29
+  },
+  "BA|windows|AA|1|1": {
+   "frauds": 3,
+   "seen": 4
+  },
+  "BA|windows|AB|0|0": {
+   "frauds": 13,
+   "seen": 121
+  },
+  "BA|windows|AB|0|1": {
+   "frauds": 3,
+   "seen": 19
+  },
+  "BA|windows|AB|1|0": {
+   "frauds": 3,
+   "seen": 87
+  },
+  "BA|windows|AB|1|1": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BA|windows|AC|0|0": {
+   "frauds": 22,
+   "seen": 176
+  },
+  "BA|windows|AC|0|1": {
+   "frauds": 1,
+   "seen": 11
+  },
+  "BA|windows|AC|1|0": {
+   "frauds": 3,
+   "seen": 41
+  },
+  "BA|windows|AC|1|1": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|windows|AD|0|0": {
+   "frauds": 5,
+   "seen": 39
+  },
+  "BA|windows|AD|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BA|windows|AD|1|0": {
+   "frauds": 1,
+   "seen": 29
+  },
+  "BA|windows|AD|1|1": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BA|x11|AA|0|0": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BA|x11|AB|0|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BA|x11|AC|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BA|x11|AD|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|linux|AA|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BB|linux|AA|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BB|linux|AB|0|0": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BB|linux|AB|1|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BB|linux|AB|1|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|linux|AC|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BB|linux|AC|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|linux|AC|1|0": {
+   "frauds": 0,
+   "seen": 17
+  },
+  "BB|linux|AD|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|linux|AD|1|0": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BB|macintosh|AA|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|macintosh|AB|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|other|AA|0|0": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BB|other|AA|1|0": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BB|other|AB|0|0": {
+   "frauds": 0,
+   "seen": 10
+  },
+  "BB|other|AB|1|0": {
+   "frauds": 0,
+   "seen": 9
+  },
+  "BB|other|AC|0|0": {
+   "frauds": 1,
+   "seen": 11
+  },
+  "BB|other|AC|1|0": {
+   "frauds": 0,
+   "seen": 9
+  },
+  "BB|other|AD|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|other|AD|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BB|windows|AA|0|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BB|windows|AA|1|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BB|windows|AB|0|0": {
+   "frauds": 1,
+   "seen": 14
+  },
+  "BB|windows|AB|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|windows|AB|1|0": {
+   "frauds": 0,
+   "seen": 22
+  },
+  "BB|windows|AC|0|0": {
+   "frauds": 1,
+   "seen": 10
+  },
+  "BB|windows|AC|1|0": {
+   "frauds": 1,
+   "seen": 13
+  },
+  "BB|windows|AC|1|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BB|windows|AD|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BB|windows|AD|1|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BC|linux|AA|0|0": {
+   "frauds": 1,
+   "seen": 8
+  },
+  "BC|linux|AA|1|0": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BC|linux|AB|0|0": {
+   "frauds": 0,
+   "seen": 13
+  },
+  "BC|linux|AB|1|0": {
+   "frauds": 0,
+   "seen": 12
+  },
+  "BC|linux|AC|0|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BC|linux|AC|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|linux|AC|1|0": {
+   "frauds": 0,
+   "seen": 16
+  },
+  "BC|linux|AD|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BC|linux|AD|1|0": {
+   "frauds": 0,
+   "seen": 7
+  },
+  "BC|linux|AD|1|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|macintosh|AA|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BC|macintosh|AB|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BC|macintosh|AB|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|macintosh|AC|0|0": {
+   "frauds": 1,
+   "seen": 5
+  },
+  "BC|macintosh|AD|0|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BC|other|AA|0|0": {
+   "frauds": 0,
+   "seen": 13
+  },
+  "BC|other|AA|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|other|AA|1|0": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BC|other|AB|0|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BC|other|AB|1|0": {
+   "frauds": 0,
+   "seen": 10
+  },
+  "BC|other|AB|1|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|other|AC|0|0": {
+   "frauds": 0,
+   "seen": 13
+  },
+  "BC|other|AC|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|other|AC|1|0": {
+   "frauds": 0,
+   "seen": 20
+  },
+  "BC|other|AD|0|0": {
+   "frauds": 0,
+   "seen": 7
+  },
+  "BC|other|AD|1|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BC|windows|AA|0|0": {
+   "frauds": 0,
+   "seen": 11
+  },
+  "BC|windows|AA|1|0": {
+   "frauds": 0,
+   "seen": 9
+  },
+  "BC|windows|AB|0|0": {
+   "frauds": 1,
+   "seen": 21
+  },
+  "BC|windows|AB|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|windows|AB|1|0": {
+   "frauds": 1,
+   "seen": 31
+  },
+  "BC|windows|AC|0|0": {
+   "frauds": 0,
+   "seen": 12
+  },
+  "BC|windows|AC|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|windows|AC|1|0": {
+   "frauds": 0,
+   "seen": 16
+  },
+  "BC|windows|AD|0|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BC|windows|AD|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|windows|AD|1|0": {
+   "frauds": 0,
+   "seen": 13
+  },
+  "BC|x11|AA|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|x11|AB|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BC|x11|AB|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BD|linux|AB|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BD|linux|AB|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BD|other|AA|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BD|other|AC|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BD|windows|AA|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BD|windows|AA|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BD|windows|AB|0|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BD|windows|AB|0|1": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BD|windows|AC|1|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BD|windows|AD|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BD|windows|AD|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BD|x11|AD|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|linux|AA|0|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BE|linux|AA|1|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BE|linux|AB|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|linux|AB|1|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BE|linux|AC|0|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BE|linux|AC|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BE|linux|AD|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|linux|AD|1|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BE|macintosh|AA|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|macintosh|AB|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BE|macintosh|AC|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|macintosh|AD|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|other|AA|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|other|AA|1|0": {
+   "frauds": 0,
+   "seen": 5
+  },
+  "BE|other|AB|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BE|other|AB|1|0": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BE|other|AC|0|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|other|AC|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|other|AD|1|0": {
+   "frauds": 0,
+   "seen": 6
+  },
+  "BE|windows|AA|0|0": {
+   "frauds": 0,
+   "seen": 3
+  },
+  "BE|windows|AA|1|0": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|windows|AB|0|0": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BE|windows|AB|1|0": {
+   "frauds": 0,
+   "seen": 7
+  },
+  "BE|windows|AB|1|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|windows|AC|0|0": {
+   "frauds": 0,
+   "seen": 4
+  },
+  "BE|windows|AC|1|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BE|windows|AD|0|0": {
+   "frauds": 0,
+   "seen": 2
+  },
+  "BE|windows|AD|0|1": {
+   "frauds": 0,
+   "seen": 1
+  },
+  "BE|windows|AD|1|0": {
+   "frauds": 0,
+   "seen": 3
+  }
+ }
+}

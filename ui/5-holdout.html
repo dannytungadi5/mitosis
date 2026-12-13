@@ -1,0 +1,45 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<title>Final numbers</title><style>
+:root { --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --bg:#ffffff;
+        --accent:#b45309; --ok:#047857; --bad:#b91c1c; --warn:#a16207; }
+* { box-sizing:border-box; }
+body { margin:0; padding:32px 40px 40px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--ink); background:var(--bg); font-size:15px; line-height:1.45; }
+h1 { font-size:26px; margin:0 0 4px; letter-spacing:-0.01em; }
+h2 { font-size:19px; margin:26px 0 8px; }
+.sub { color:var(--muted); font-size:13.5px; margin:0 0 20px; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); }
+th { font-size:12px; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); font-weight:600; }
+td.num, th.num { text-align:right; }
+.chip { display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:600; }
+.block { background:#fee2e2; color:var(--bad); }
+.escalate { background:#fef3c7; color:var(--warn); }
+.approve { background:#d1fae5; color:var(--ok); }
+.fraud { color:var(--bad); font-weight:600; }
+.legit { color:var(--muted); }
+.mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; }
+.card { border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.kpi { font-size:28px; font-weight:650; letter-spacing:-0.02em; }
+.kpi small { display:block; font-size:12px; font-weight:500; color:var(--muted); letter-spacing:0; margin-top:2px; }
+.tag { font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+.note { font-size:12.5px; color:var(--muted); }
+.warnbox { border-left:3px solid var(--accent); padding:10px 14px; background:#fffbeb; font-size:13.5px; }
+.tree { display:flex; flex-direction:column; gap:10px; }
+.row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.node { border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:13px; background:#fff; }
+.node.gen0 { border-color:#94a3b8; background:#f8fafc; }
+.node.win { border-color:var(--ok); background:#ecfdf5; }
+.node.dead { border-style:dashed; color:var(--muted); }
+.node.fossil { border-style:dotted; border-color:var(--accent); color:var(--accent); cursor:pointer; }
+.arrow { color:var(--muted); }
+.panel { border:1px solid var(--accent); border-radius:10px; padding:14px 16px; background:#fffbeb; margin-top:14px; }
+button { font:inherit; padding:7px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+.footer { margin-top:26px; font-size:12px; color:var(--muted); }
+</style></head><body>
+<h1>Final numbers</h1><p class="sub">Element 5 - holdout table, review-price sensitivity, and the baseline reconciliation.</p>
+<div class="card"><h2 style="margin-top:0">Final holdout numbers (month 7), as they came out</h2><p class="note">Review price $15. Holdout rows highlighted. The champion is cheaper and more precise, but it catches fewer frauds and blocks far fewer legitimate transactions.</p><table><tr><th>genome</th><th>split</th><th class="num">rows</th><th class="num">tp</th><th class="num">fp</th><th class="num">fn</th><th class="num">escalate</th><th class="num">escalate %</th><th class="num">precision</th><th class="num">recall</th><th class="num">f1</th><th class="num">cost/1k</th></tr><tr><td>parent gen0</td><td>selection</td><td class="num">14000</td><td class="num">47</td><td class="num">431</td><td class="num">73</td><td class="num">920</td><td class="num">6.57%</td><td class="num">9.83%</td><td class="num">27.33%</td><td class="num">0.1446</td><td class="num">$4362.50</td></tr><tr><td>parent gen0</td><td>validation</td><td class="num">9000</td><td class="num">24</td><td class="num">285</td><td class="num">65</td><td class="num">565</td><td class="num">6.28%</td><td class="num">7.77%</td><td class="num">21.43%</td><td class="num">0.1140</td><td class="num">$5344.44</td></tr><tr style="background:#fffbeb"><td>parent gen0</td><td>holdout</td><td class="num">9000</td><td class="num">25</td><td class="num">331</td><td class="num">64</td><td class="num">545</td><td class="num">6.06%</td><td class="num">7.02%</td><td class="num">19.38%</td><td class="num">0.1031</td><td class="num">$5383.33</td></tr><tr><td>median champion</td><td>selection</td><td class="num">14000</td><td class="num">38</td><td class="num">252</td><td class="num">67</td><td class="num">1158</td><td class="num">8.27%</td><td class="num">13.10%</td><td class="num">22.09%</td><td class="num">0.1645</td><td class="num">$4083.57</td></tr><tr><td>median champion</td><td>validation</td><td class="num">9000</td><td class="num">20</td><td class="num">160</td><td class="num">64</td><td class="num">737</td><td class="num">8.19%</td><td class="num">11.11%</td><td class="num">17.86%</td><td class="num">0.1370</td><td class="num">$5228.33</td></tr><tr style="background:#fffbeb"><td>median champion</td><td>holdout</td><td class="num">9000</td><td class="num">20</td><td class="num">188</td><td class="num">64</td><td class="num">703</td><td class="num">7.81%</td><td class="num">9.62%</td><td class="num">15.50%</td><td class="num">0.1187</td><td class="num">$5249.44</td></tr></table><div class="grid3" style="margin-top:16px"><div class="card"><div class="kpi">-$133,89<small>cost per 1,000 rows, holdout</small></div></div><div class="card"><div class="kpi">331 → 188<small>legit transactions blocked</small></div></div><div class="card"><div class="kpi">25 → 20<small>frauds caught (down)</small></div></div></div></div><div class="card"><h2 style="margin-top:0">Review price sensitivity</h2><p class="note">As review gets more expensive, evolution stops dumping cases into the queue: the escalation rate of the winner falls 9.92% &rarr; 8.27% &rarr; 5.81%.</p><table><tr><th class="num">price</th><th>winner genome</th><th>basis</th><th class="num">selection escalation</th><th class="num">selection fitness</th><th class="num">validation fitness</th></tr><tr><td class="num">$5</td><td class="mono">x-c04e1562-mcf7ee4</td><td>1 seed</td><td class="num">9.92%</td><td class="num">$-3342.50</td><td class="num">$-4391.67</td></tr><tr style="background:#fffbeb"><td class="num">$15</td><td class="mono">gen2-c-mf75b18-m049b6c-mc86a09</td><td>median 3 seed</td><td class="num">8.27%</td><td class="num">$-4083.57</td><td class="num">$-5228.33</td></tr><tr><td class="num">$40</td><td class="mono">x-2df86e5b-m7b1f7b</td><td>1 seed</td><td class="num">5.81%</td><td class="num">$-5627.50</td><td class="num">$-6835.56</td></tr></table></div><div class="card"><h2 style="margin-top:0">Baseline holdout reconciliation</h2><p class="note">Two numbers that looked contradictory: $5,206.67 (stage 1) vs $5,383.33 (final run). Two factors plus one interaction explain all of it.</p><table><tr><th>cell</th><th class="num">tp</th><th class="num">fp</th><th class="num">fn</th><th class="num">escalate</th><th class="num">precision</th><th class="num">recall</th><th class="num">cost/1k</th></tr><tr><td>no memory, $5</td><td class="num">22</td><td class="num">324</td><td class="num">73</td><td class="num">452</td><td class="num">6.36%</td><td class="num">17.05%</td><td class="num">$5206.67</td></tr><tr><td>no memory, $15</td><td class="num">22</td><td class="num">324</td><td class="num">73</td><td class="num">452</td><td class="num">6.36%</td><td class="num">17.05%</td><td class="num">$5708.89</td></tr><tr><td>inherited memory, $5</td><td class="num">25</td><td class="num">331</td><td class="num">64</td><td class="num">545</td><td class="num">7.02%</td><td class="num">19.38%</td><td class="num">$4777.78</td></tr><tr><td>inherited memory, $15</td><td class="num">25</td><td class="num">331</td><td class="num">64</td><td class="num">545</td><td class="num">7.02%</td><td class="num">19.38%</td><td class="num">$5383.33</td></tr></table><div class="warnbox" style="margin-top:12px">5206.67 (base) +502.22 (review price $5&rarr;$15) -428.89 (memory) +103.33 (interaction) = <b>5383.33</b>. Unexplained remainder: $0.00. Interaction = 93 extra escalations &times; $10 price difference.</div></div>
+<div class="footer">Mitosis · Archil Holiday Hackathon · data dari run Archil (lihat results/)</div>
+<script></script></body></html>

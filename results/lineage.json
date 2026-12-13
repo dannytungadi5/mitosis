@@ -1,0 +1,192 @@
+{
+  "generation": 2,
+  "created_at": "2026-12-13T02:42:00Z",
+  "parent": {
+    "branch": "main",
+    "checkpoint": "gen2-parent",
+    "genome": "mitosis-gen0",
+    "memory": {
+      "built_from": "warmup months 0-3",
+      "patterns": 177,
+      "flagged_cases": 1996
+    },
+    "selection_eval": {
+      "block": 478,
+      "cost_per_1k": 3705.357143,
+      "escalate": 920,
+      "f1": 0.144615,
+      "fitness": -3705.357143,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+    },
+    "validation": {
+      "block": 309,
+      "cost_per_1k": 4716.666667,
+      "escalate": 565,
+      "f1": 0.114014,
+      "fitness": -4716.666667,
+      "fn": 65,
+      "fp": 285,
+      "precision": 0.07767,
+      "recall": 0.214286,
+      "tp": 24
+    }
+  },
+  "descendants": [
+    {
+      "branch": "gen2-a",
+      "filesystem_id": "dsk-REDACTED",
+      "mutation": {
+        "kind": "threshold",
+        "description": "Ambang blokir diturunkan 0,89 -> 0,85: agent lebih cepat memblokir."
+      },
+      "selection_eval": {
+        "block": 563,
+        "cost_per_1k": 3819.642857,
+        "escalate": 835,
+        "f1": 0.138776,
+        "fitness": -3819.642857,
+        "fn": 73,
+        "fp": 512,
+        "precision": 0.090586,
+        "recall": 0.296512,
+        "tp": 51
+      },
+      "validation": {
+        "block": 374,
+        "cost_per_1k": 4858.333333,
+        "escalate": 500,
+        "f1": 0.102881,
+        "fitness": -4858.333333,
+        "fn": 65,
+        "fp": 349,
+        "precision": 0.066845,
+        "recall": 0.223214,
+        "tp": 25
+      },
+      "status": "dead",
+      "fossil_checkpoint": "fossil-gen2-a",
+      "extinction_reason": "Kalah karena false positive. Di seleksi blokir naik 478->563 (FP +81, TP +4); di validasi 309->374 (FP +64, TP +1). Memblokir jauh lebih banyak transaksi sah tanpa menangkap fraud yang sepadan: biaya +$114/1k di seleksi, +$142/1k di validasi."
+    },
+    {
+      "branch": "gen2-b",
+      "filesystem_id": "dsk-REDACTED",
+      "mutation": {
+        "kind": "rule_weight",
+        "description": "Bobot r03_windows_high_risk 0,546 -> 0,70."
+      },
+      "selection_eval": {
+        "block": 478,
+        "cost_per_1k": 3708.928571,
+        "escalate": 930,
+        "f1": 0.144615,
+        "fitness": -3708.928571,
+        "fn": 73,
+        "fp": 431,
+        "precision": 0.098326,
+        "recall": 0.273256,
+        "tp": 47
+      },
+      "validation": {
+        "block": 309,
+        "cost_per_1k": 4719.444444,
+        "escalate": 570,
+        "f1": 0.114014,
+        "fitness": -4719.444444,
+        "fn": 65,
+        "fp": 285,
+        "precision": 0.07767,
+        "recall": 0.214286,
+        "tp": 24
+      },
+      "status": "dead",
+      "fossil_checkpoint": "fossil-gen2-b",
+      "extinction_reason": "Kalah karena mutasinya hampir tidak mengubah keputusan: blokir, TP, dan FP identik dengan induk di kedua split; hanya 10 kasus bergeser dari setuju ke eskalasi, jadi biayanya sedikit lebih buruk (-$3,6/1k). Rule r03 hampir selalu menyala bersama r05 sehingga menaikkan bobotnya tidak menambah sinyal."
+    },
+    {
+      "branch": "gen2-c",
+      "filesystem_id": "dsk-REDACTED",
+      "mutation": {
+        "kind": "condition_value",
+        "description": "r05_housing_ba_high_risk: credit_risk_score > 250 -> > 220."
+      },
+      "selection_eval": {
+        "block": 545,
+        "cost_per_1k": 3608.571429,
+        "escalate": 954,
+        "f1": 0.153417,
+        "fitness": -3608.571429,
+        "fn": 67,
+        "fp": 490,
+        "precision": 0.100917,
+        "recall": 0.319767,
+        "tp": 55
+      },
+      "validation": {
+        "block": 337,
+        "cost_per_1k": 4776.666667,
+        "escalate": 638,
+        "f1": 0.111359,
+        "fitness": -4776.666667,
+        "fn": 64,
+        "fp": 312,
+        "precision": 0.074184,
+        "recall": 0.223214,
+        "tp": 25
+      },
+      "status": "dead",
+      "fossil_checkpoint": "fossil-gen2-c",
+      "extinction_reason": "Menang di seleksi (-3608,57 vs induk -3705,36) tapi kalah di bulan berikutnya: di validasi FP naik 285->312 (+27) dengan TP hanya +1, jadi -4776,67 vs -4716,67. Ambang yang dilonggarkan menangkap lebih banyak di bulan 4-5 tapi tidak terbawa ke bulan 6."
+    },
+    {
+      "branch": "gen2-d",
+      "filesystem_id": "dsk-REDACTED",
+      "mutation": {
+        "kind": "new_rule",
+        "description": "Rule baru r13_housing_ba_no_bank: housing_status=BA DAN bank_months_count<0, bobot 0,45."
+      },
+      "selection_eval": {
+        "block": 494,
+        "cost_per_1k": 3640.357143,
+        "escalate": 1168,
+        "f1": 0.147147,
+        "fitness": -3640.357143,
+        "fn": 68,
+        "fp": 445,
+        "precision": 0.09919,
+        "recall": 0.284884,
+        "tp": 49
+      },
+      "validation": {
+        "block": 317,
+        "cost_per_1k": 4699.444444,
+        "escalate": 694,
+        "f1": 0.111888,
+        "fitness": -4699.444444,
+        "fn": 63,
+        "fp": 293,
+        "precision": 0.07571,
+        "recall": 0.214286,
+        "tp": 24
+      },
+      "status": "alive",
+      "extinction_reason": null
+    }
+  ],
+  "winner": {
+    "branch": "gen2-d",
+    "chosen_by": "fitness di validation (bulan 6)",
+    "why": "Satu-satunya keturunan yang mengalahkan induk di kedua split: -3640,36 vs -3705,36 (seleksi) dan -4699,44 vs -4716,67 (validasi). Rule baru menambah fraud tertangkap tanpa menaikkan FP sebanyak gen2-c. Catatan: eskalasinya paling tinggi (1.168 di seleksi, 8,3%)."
+  },
+  "resurrection": {
+    "branch": "gen2-resurrect-c",
+    "filesystem_id": "dsk-REDACTED",
+    "from_checkpoint": "fossil-gen2-c",
+    "from_branch": "gen2-c",
+    "result": "hash hasil identik dengan run asli gen2-c (51bb8e11\u2026 seleksi, 897d9e77\u2026 validasi)"
+  },
+  "holdout_lock": "data/holdout.csv dihapus dari disk. Kode evolusi hanya membaca data/warmup.csv, data/selection_eval.csv, data/validation.csv. Holdout tetap di mesin lokal, dibuka sekali di tahap 4."
+}

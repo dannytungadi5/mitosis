@@ -1,0 +1,214 @@
+{
+  "costs": {
+    "escalation": 40.0,
+    "false_positive": 25.0,
+    "missed_fraud": 500.0
+  },
+  "fitness_definition": "cost = missed_fraud*500 + false_positive*25 + escalation*5; fitness = -cost/rows*1000",
+  "genome_version": 1,
+  "mutation": {
+    "description": "r05_housing_ba_high_risk: credit_risk_score > 250 -> > 220: ambang risiko kredit dilonggarkan.",
+    "kind": "condition_value"
+  },
+  "name": "gen2-c-m40c323",
+  "origin": {
+    "description": "hapus rule r10_no_other_cards_high_risk",
+    "kind": "mutation",
+    "operation": "remove_rule",
+    "parent": "gen2-c"
+  },
+  "parent": "mitosis-gen0",
+  "rules": [
+    {
+      "all": [
+        {
+          "feature": "name_email_similarity",
+          "op": "lt",
+          "value": 0.1
+        },
+        {
+          "feature": "credit_risk_score",
+          "op": "gt",
+          "value": 250
+        }
+      ],
+      "id": "r01_low_similarity_high_risk",
+      "selection_lift": 10.55,
+      "weight": 0.55
+    },
+    {
+      "all": [
+        {
+          "feature": "housing_status",
+          "op": "eq",
+          "value": "BA"
+        },
+        {
+          "feature": "foreign_request",
+          "op": "eq",
+          "value": 1
+        }
+      ],
+      "id": "r02_housing_ba_foreign",
+      "selection_lift": 8.29,
+      "weight": 0.55
+    },
+    {
+      "all": [
+        {
+          "feature": "device_os",
+          "op": "eq",
+          "value": "windows"
+        },
+        {
+          "feature": "credit_risk_score",
+          "op": "gt",
+          "value": 250
+        }
+      ],
+      "id": "r03_windows_high_risk",
+      "selection_lift": 7.79,
+      "weight": 0.546
+    },
+    {
+      "all": [
+        {
+          "feature": "keep_alive_session",
+          "op": "eq",
+          "value": 0
+        },
+        {
+          "feature": "credit_risk_score",
+          "op": "gt",
+          "value": 250
+        }
+      ],
+      "id": "r04_no_keepalive_high_risk",
+      "selection_lift": 7.31,
+      "weight": 0.537
+    },
+    {
+      "all": [
+        {
+          "feature": "housing_status",
+          "op": "eq",
+          "value": "BA"
+        },
+        {
+          "feature": "credit_risk_score",
+          "op": "gt",
+          "value": 220
+        }
+      ],
+      "id": "r05_housing_ba_high_risk",
+      "selection_lift": 7.3,
+      "weight": 0.537
+    },
+    {
+      "all": [
+        {
+          "feature": "payment_type",
+          "op": "eq",
+          "value": "AC"
+        },
+        {
+          "feature": "credit_risk_score",
+          "op": "gt",
+          "value": 250
+        }
+      ],
+      "id": "r06_paytype_ac_high_risk",
+      "selection_lift": 6.35,
+      "weight": 0.517
+    },
+    {
+      "all": [
+        {
+          "feature": "bank_months_count",
+          "op": "lt",
+          "value": 0
+        },
+        {
+          "feature": "credit_risk_score",
+          "op": "gt",
+          "value": 250
+        }
+      ],
+      "id": "r07_no_bank_history_high_risk",
+      "selection_lift": 6.28,
+      "weight": 0.515
+    },
+    {
+      "all": [
+        {
+          "feature": "housing_status",
+          "op": "eq",
+          "value": "BA"
+        },
+        {
+          "feature": "name_email_similarity",
+          "op": "lt",
+          "value": 0.1
+        }
+      ],
+      "id": "r08_housing_ba_low_similarity",
+      "selection_lift": 6.17,
+      "weight": 0.513
+    },
+    {
+      "all": [
+        {
+          "feature": "phone_home_valid",
+          "op": "eq",
+          "value": 0
+        },
+        {
+          "feature": "credit_risk_score",
+          "op": "gt",
+          "value": 250
+        }
+      ],
+      "id": "r09_home_invalid_high_risk",
+      "selection_lift": 6.14,
+      "weight": 0.512
+    },
+    {
+      "all": [
+        {
+          "feature": "housing_status",
+          "op": "eq",
+          "value": "BA"
+        },
+        {
+          "feature": "payment_type",
+          "op": "eq",
+          "value": "AC"
+        }
+      ],
+      "id": "r11_housing_ba_paytype_ac",
+      "selection_lift": 5.76,
+      "weight": 0.503
+    },
+    {
+      "all": [
+        {
+          "feature": "housing_status",
+          "op": "eq",
+          "value": "BA"
+        },
+        {
+          "feature": "keep_alive_session",
+          "op": "eq",
+          "value": 0
+        }
+      ],
+      "id": "r12_housing_ba_no_keepalive",
+      "selection_lift": 5.47,
+      "weight": 0.495
+    }
+  ],
+  "thresholds": {
+    "block": 0.89,
+    "escalate": 0.55
+  }
+}

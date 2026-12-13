@@ -1,0 +1,138 @@
+{
+ "stage": "3b",
+ "escalation_cost_usd": 15,
+ "generations": 6,
+ "seeds": [
+  20261213,
+  20261214,
+  20261215
+ ],
+ "holdout_lock": "data/holdout.csv tidak ada di disk; tidak dibaca",
+ "curves": {
+  "selection": [
+   {
+    "generation": 1,
+    "min": -4290.0,
+    "median": -4290.0,
+    "max": -4290.0
+   },
+   {
+    "generation": 2,
+    "min": -4257.142857,
+    "median": -4255.357143,
+    "max": -4192.142857
+   },
+   {
+    "generation": 3,
+    "min": -4249.642857,
+    "median": -4191.428571,
+    "max": -4133.928571
+   },
+   {
+    "generation": 4,
+    "min": -4249.642857,
+    "median": -4184.642857,
+    "max": -4107.5
+   },
+   {
+    "generation": 5,
+    "min": -4189.285714,
+    "median": -4184.642857,
+    "max": -4097.142857
+   },
+   {
+    "generation": 6,
+    "min": -4165.0,
+    "median": -4083.571429,
+    "max": -4007.142857
+   }
+  ],
+  "validation": [
+   {
+    "generation": 1,
+    "min": -5485.555556,
+    "median": -5485.555556,
+    "max": -5485.555556
+   },
+   {
+    "generation": 2,
+    "min": -5463.333333,
+    "median": -5447.777778,
+    "max": -5400.555556
+   },
+   {
+    "generation": 3,
+    "min": -5459.444444,
+    "median": -5352.777778,
+    "max": -5345.0
+   },
+   {
+    "generation": 4,
+    "min": -5459.444444,
+    "median": -5348.888889,
+    "max": -5316.666667
+   },
+   {
+    "generation": 5,
+    "min": -5363.333333,
+    "median": -5348.888889,
+    "max": -5310.555556
+   },
+   {
+    "generation": 6,
+    "min": -5343.888889,
+    "median": -5228.333333,
+    "max": -5201.111111
+   }
+  ]
+ },
+ "finals": [
+  {
+   "seed": 20261213,
+   "genome": "gen2-c-md35a02-m347ebc-mc9d784-m109618",
+   "selection_fitness": -4165.0,
+   "validation_fitness": -5343.888889,
+   "escalation_rate_selection": 0.076357,
+   "escalation_rate_validation": 0.077556,
+   "selection_gain_gen1_to_gen6": 125.0,
+   "validation_gain_gen1_to_gen6": 141.67
+  },
+  {
+   "seed": 20261214,
+   "genome": "x-8268c84e-m335e54-m65d68f",
+   "selection_fitness": -4007.142857,
+   "validation_fitness": -5201.111111,
+   "escalation_rate_selection": 0.081071,
+   "escalation_rate_validation": 0.081,
+   "selection_gain_gen1_to_gen6": 282.86,
+   "validation_gain_gen1_to_gen6": 284.44
+  },
+  {
+   "seed": 20261215,
+   "genome": "gen2-c-mf75b18-m049b6c-mc86a09",
+   "selection_fitness": -4083.571429,
+   "validation_fitness": -5228.333333,
+   "escalation_rate_selection": 0.082714,
+   "escalation_rate_validation": 0.081889,
+   "selection_gain_gen1_to_gen6": 206.43,
+   "validation_gain_gen1_to_gen6": 257.22
+  }
+ ],
+ "median_champion": {
+  "seed": 20261215,
+  "genome": "gen2-c-mf75b18-m049b6c-mc86a09",
+  "selection_fitness": -4083.571429,
+  "validation_fitness": -5228.333333,
+  "escalation_rate_selection": 0.082714,
+  "escalation_rate_validation": 0.081889,
+  "selection_gain_gen1_to_gen6": 206.43,
+  "validation_gain_gen1_to_gen6": 257.22
+ },
+ "verdict": {
+  "all_seeds_improve_both_splits": true,
+  "min_curve_improves_every_generation_selection": true,
+  "min_curve_improves_every_generation_validation": true,
+  "spread_validation_gen6": 142.77777799999967,
+  "consistent": true
+ }
+}

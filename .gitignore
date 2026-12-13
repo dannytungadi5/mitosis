@@ -1,0 +1,19 @@
+# dataset and derived data are rebuilt from the Kaggle original, never committed
+/Base.csv
+/data/*
+!/data/README.md
+/out/
+/ui-data/
+/memory/
+/genome.json
+
+# runtime
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
+
+# local scratch
+.env
+*.key
+cmd*.txt

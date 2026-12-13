@@ -1,0 +1,14 @@
+{
+ "generation": 1,
+ "population": [
+  "gen2-a",
+  "gen2-c",
+  "gen2-c-m40c323",
+  "gen2-a-m9bae1a",
+  "x-27e777c6-m76c377",
+  "gen2-b"
+ ],
+ "champion": "gen2-a",
+ "champion_selection_fitness": -5907.142857,
+ "champion_validation_fitness": -6802.777778
+}

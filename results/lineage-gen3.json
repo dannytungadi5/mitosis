@@ -1,0 +1,357 @@
+{
+ "stage": 3,
+ "generations": 6,
+ "population_size": 6,
+ "founders": [
+  "gen2-a",
+  "gen2-b",
+  "gen2-c",
+  "gen2-d"
+ ],
+ "seed": 20261213,
+ "selection_split": "data/selection_eval.csv (months 4-5)",
+ "validation_split": "data/validation.csv (month 6)",
+ "holdout_lock": "data/holdout.csv tidak ada di disk; tidak dibaca kode evolusi",
+ "determinism": "run $5 diulang dua kali di disk, sha256 out/gen3-p5.json identik: 3020b3925841b42f89938ba54f1e6b778a3e9a27ac318129eca3644bf773e3f7",
+ "runs": [
+  {
+   "escalation_cost_usd": 5,
+   "curve_selection_fitness": [
+    -3608.571429,
+    -3593.571429,
+    -3593.571429,
+    -3434.285714,
+    -3430.357143,
+    -3342.5
+   ],
+   "curve_validation_fitness": [
+    -4776.666667,
+    -4642.777778,
+    -4642.777778,
+    -4514.444444,
+    -4507.777778,
+    -4391.666667
+   ],
+   "champion_per_generation": [
+    {
+     "gen": 1,
+     "genome": "gen2-c",
+     "selection": -3608.571429,
+     "validation": -4776.666667,
+     "escalation_rate_selection": 0.068143,
+     "distance_champion_vs_diverse": 2
+    },
+    {
+     "gen": 2,
+     "genome": "gen2-d-m7ee5bb",
+     "selection": -3593.571429,
+     "validation": -4642.777778,
+     "escalation_rate_selection": 0.085143,
+     "distance_champion_vs_diverse": 4
+    },
+    {
+     "gen": 3,
+     "genome": "gen2-d-m7ee5bb",
+     "selection": -3593.571429,
+     "validation": -4642.777778,
+     "escalation_rate_selection": 0.085143,
+     "distance_champion_vs_diverse": 4
+    },
+    {
+     "gen": 4,
+     "genome": "x-26246b10-mc04e15",
+     "selection": -3434.285714,
+     "validation": -4514.444444,
+     "escalation_rate_selection": 0.094,
+     "distance_champion_vs_diverse": 5
+    },
+    {
+     "gen": 5,
+     "genome": "x-a93bbea9",
+     "selection": -3430.357143,
+     "validation": -4507.777778,
+     "escalation_rate_selection": 0.093929,
+     "distance_champion_vs_diverse": 4
+    },
+    {
+     "gen": 6,
+     "genome": "x-c04e1562-mcf7ee4",
+     "selection": -3342.5,
+     "validation": -4391.666667,
+     "escalation_rate_selection": 0.099214,
+     "distance_champion_vs_diverse": 5
+    }
+   ],
+   "winner": {
+    "genome": "x-c04e1562-mcf7ee4",
+    "selection": {
+     "cost_per_1k": 3342.5,
+     "escalate": 1389,
+     "escalation_rate": 0.099214,
+     "f1": 0.15873,
+     "fitness": -3342.5,
+     "fn": 68,
+     "fp": 234,
+     "precision": 0.130112,
+     "recall": 0.203488,
+     "tp": 35
+    },
+    "validation": {
+     "cost_per_1k": 4391.666667,
+     "escalate": 835,
+     "escalation_rate": 0.092778,
+     "f1": 0.13986,
+     "fitness": -4391.666667,
+     "fn": 63,
+     "fp": 154,
+     "precision": 0.114943,
+     "recall": 0.178571,
+     "tp": 20
+    }
+   },
+   "extinction_reason_counts": {
+    "Kalah karena melewatkan fraud": 1,
+    "Kalah karena false positive": 18
+   },
+   "checkpoints": [
+    "gen3-p5-g1",
+    "gen3-p5-g2",
+    "gen3-p5-g3",
+    "gen3-p5-g4",
+    "gen3-p5-g5",
+    "gen3-p5-g6"
+   ]
+  },
+  {
+   "escalation_cost_usd": 15,
+   "curve_selection_fitness": [
+    -4290.0,
+    -4257.142857,
+    -4249.642857,
+    -4249.642857,
+    -4189.285714,
+    -4165.0
+   ],
+   "curve_validation_fitness": [
+    -5485.555556,
+    -5463.333333,
+    -5459.444444,
+    -5459.444444,
+    -5363.333333,
+    -5343.888889
+   ],
+   "champion_per_generation": [
+    {
+     "gen": 1,
+     "genome": "gen2-c",
+     "selection": -4290.0,
+     "validation": -5485.555556,
+     "escalation_rate_selection": 0.068143,
+     "distance_champion_vs_diverse": 2
+    },
+    {
+     "gen": 2,
+     "genome": "gen2-c-md35a02",
+     "selection": -4257.142857,
+     "validation": -5463.333333,
+     "escalation_rate_selection": 0.072857,
+     "distance_champion_vs_diverse": 3
+    },
+    {
+     "gen": 3,
+     "genome": "gen2-c-md35a02-m347ebc",
+     "selection": -4249.642857,
+     "validation": -5459.444444,
+     "escalation_rate_selection": 0.073071,
+     "distance_champion_vs_diverse": 4
+    },
+    {
+     "gen": 4,
+     "genome": "gen2-c-md35a02-m347ebc",
+     "selection": -4249.642857,
+     "validation": -5459.444444,
+     "escalation_rate_selection": 0.073071,
+     "distance_champion_vs_diverse": 4
+    },
+    {
+     "gen": 5,
+     "genome": "x-347ebc7a-m91f589",
+     "selection": -4189.285714,
+     "validation": -5363.333333,
+     "escalation_rate_selection": 0.074643,
+     "distance_champion_vs_diverse": 5
+    },
+    {
+     "gen": 6,
+     "genome": "gen2-c-md35a02-m347ebc-mc9d784-m109618",
+     "selection": -4165.0,
+     "validation": -5343.888889,
+     "escalation_rate_selection": 0.076357,
+     "distance_champion_vs_diverse": 6
+    }
+   ],
+   "winner": {
+    "genome": "gen2-c-md35a02-m347ebc-mc9d784-m109618",
+    "selection": {
+     "cost_per_1k": 4165.0,
+     "escalate": 1069,
+     "escalation_rate": 0.076357,
+     "f1": 0.161687,
+     "fitness": -4165.0,
+     "fn": 67,
+     "fp": 351,
+     "precision": 0.115869,
+     "recall": 0.267442,
+     "tp": 46
+    },
+    "validation": {
+     "cost_per_1k": 5343.888889,
+     "escalate": 698,
+     "escalation_rate": 0.077556,
+     "f1": 0.117318,
+     "fitness": -5343.888889,
+     "fn": 64,
+     "fp": 225,
+     "precision": 0.085366,
+     "recall": 0.1875,
+     "tp": 21
+    }
+   },
+   "extinction_reason_counts": {
+    "Kalah karena false positive": 14,
+    "Kalah karena melewatkan fraud": 3
+   },
+   "checkpoints": []
+  },
+  {
+   "escalation_cost_usd": 40,
+   "curve_selection_fitness": [
+    -5907.142857,
+    -5845.714286,
+    -5845.714286,
+    -5831.071429,
+    -5627.5,
+    -5627.5
+   ],
+   "curve_validation_fitness": [
+    -6802.777778,
+    -6999.444444,
+    -6999.444444,
+    -6992.777778,
+    -6835.555556,
+    -6835.555556
+   ],
+   "champion_per_generation": [
+    {
+     "gen": 1,
+     "genome": "gen2-a",
+     "selection": -5907.142857,
+     "validation": -6802.777778,
+     "escalation_rate_selection": 0.059643,
+     "distance_champion_vs_diverse": 1
+    },
+    {
+     "gen": 2,
+     "genome": "gen2-c-m40c323",
+     "selection": -5845.714286,
+     "validation": -6999.444444,
+     "escalation_rate_selection": 0.067929,
+     "distance_champion_vs_diverse": 3
+    },
+    {
+     "gen": 3,
+     "genome": "gen2-c-m40c323",
+     "selection": -5845.714286,
+     "validation": -6999.444444,
+     "escalation_rate_selection": 0.067929,
+     "distance_champion_vs_diverse": 3
+    },
+    {
+     "gen": 4,
+     "genome": "x-0118eaaa-m350ae2",
+     "selection": -5831.071429,
+     "validation": -6992.777778,
+     "escalation_rate_selection": 0.067071,
+     "distance_champion_vs_diverse": 4
+    },
+    {
+     "gen": 5,
+     "genome": "x-2df86e5b-m7b1f7b",
+     "selection": -5627.5,
+     "validation": -6835.555556,
+     "escalation_rate_selection": 0.058143,
+     "distance_champion_vs_diverse": 6
+    },
+    {
+     "gen": 6,
+     "genome": "x-2df86e5b-m7b1f7b",
+     "selection": -5627.5,
+     "validation": -6835.555556,
+     "escalation_rate_selection": 0.058143,
+     "distance_champion_vs_diverse": 6
+    }
+   ],
+   "winner": {
+    "genome": "x-2df86e5b-m7b1f7b",
+    "selection": {
+     "cost_per_1k": 5627.5,
+     "escalate": 814,
+     "escalation_rate": 0.058143,
+     "f1": 0.156729,
+     "fitness": -5627.5,
+     "fn": 74,
+     "fp": 369,
+     "precision": 0.110843,
+     "recall": 0.267442,
+     "tp": 46
+    },
+    "validation": {
+     "cost_per_1k": 6835.555556,
+     "escalate": 508,
+     "escalation_rate": 0.056444,
+     "f1": 0.105263,
+     "fitness": -6835.555556,
+     "fn": 70,
+     "fp": 248,
+     "precision": 0.074627,
+     "recall": 0.178571,
+     "tp": 20
+    }
+   },
+   "extinction_reason_counts": {
+    "Kalah karena antrean eskalasi membengkak": 4,
+    "Kalah karena false positive": 13
+   },
+   "checkpoints": []
+  }
+ ],
+ "crossover_example": {
+  "run_escalation_cost": 40,
+  "generation": 4,
+  "genome": "x-8218497d",
+  "parents": [
+   "x-0118eaaa-m350ae2",
+   "gen2-c-m40c323-m0118ea-m821849"
+  ],
+  "diff": [
+   "rule c2_windows_foreign (device_os=windows DAN foreign_request=1, bobot 0,50) hanya ada di induk B, anak mewarisinya utuh dari B",
+   "rule r02_housing_ba_foreign: induk A punya bobot 0,715 (hasil mutasi), induk B 0,55; anak mengambil versi B (0,55)",
+   "ambang blokir diambil dari induk A (0,89)"
+  ],
+  "rule_origin": {
+   "c2_windows_foreign": "gen2-c-m40c323-m0118ea-m821849",
+   "r01_low_similarity_high_risk": "gen2-c-m40c323-m0118ea-m821849",
+   "r02_housing_ba_foreign": "gen2-c-m40c323-m0118ea-m821849",
+   "r03_windows_high_risk": "gen2-c-m40c323-m0118ea-m821849",
+   "r04_no_keepalive_high_risk": "gen2-c-m40c323-m0118ea-m821849",
+   "r05_housing_ba_high_risk": "gen2-c-m40c323-m0118ea-m821849",
+   "r06_paytype_ac_high_risk": "gen2-c-m40c323-m0118ea-m821849",
+   "r07_no_bank_history_high_risk": "gen2-c-m40c323-m0118ea-m821849",
+   "r08_housing_ba_low_similarity": "x-0118eaaa-m350ae2",
+   "r09_home_invalid_high_risk": "gen2-c-m40c323-m0118ea-m821849",
+   "r11_housing_ba_paytype_ac": "x-0118eaaa-m350ae2",
+   "r12_housing_ba_no_keepalive": "gen2-c-m40c323-m0118ea-m821849"
+  }
+ },
+ "note_generation_1_crossover": "Crossover generasi 1 hampir tidak menghasilkan diff karena keempat pendiri berbagi 12 rule yang sama; baru di generasi 2+ bobot dan rule berbeda sehingga diff-nya terbaca."
+}

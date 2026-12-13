@@ -1,0 +1,48 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<title>Lineage tree</title><style>
+:root { --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --bg:#ffffff;
+        --accent:#b45309; --ok:#047857; --bad:#b91c1c; --warn:#a16207; }
+* { box-sizing:border-box; }
+body { margin:0; padding:32px 40px 40px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--ink); background:var(--bg); font-size:15px; line-height:1.45; }
+h1 { font-size:26px; margin:0 0 4px; letter-spacing:-0.01em; }
+h2 { font-size:19px; margin:26px 0 8px; }
+.sub { color:var(--muted); font-size:13.5px; margin:0 0 20px; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); }
+th { font-size:12px; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); font-weight:600; }
+td.num, th.num { text-align:right; }
+.chip { display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:600; }
+.block { background:#fee2e2; color:var(--bad); }
+.escalate { background:#fef3c7; color:var(--warn); }
+.approve { background:#d1fae5; color:var(--ok); }
+.fraud { color:var(--bad); font-weight:600; }
+.legit { color:var(--muted); }
+.mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; }
+.card { border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.kpi { font-size:28px; font-weight:650; letter-spacing:-0.02em; }
+.kpi small { display:block; font-size:12px; font-weight:500; color:var(--muted); letter-spacing:0; margin-top:2px; }
+.tag { font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+.note { font-size:12.5px; color:var(--muted); }
+.warnbox { border-left:3px solid var(--accent); padding:10px 14px; background:#fffbeb; font-size:13.5px; }
+.tree { display:flex; flex-direction:column; gap:10px; }
+.row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.node { border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:13px; background:#fff; }
+.node.gen0 { border-color:#94a3b8; background:#f8fafc; }
+.node.win { border-color:var(--ok); background:#ecfdf5; }
+.node.dead { border-style:dashed; color:var(--muted); }
+.node.fossil { border-style:dotted; border-color:var(--accent); color:var(--accent); cursor:pointer; }
+.arrow { color:var(--muted); }
+.panel { border:1px solid var(--accent); border-radius:10px; padding:14px 16px; background:#fffbeb; margin-top:14px; }
+button { font:inherit; padding:7px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+.footer { margin-top:26px; font-size:12px; color:var(--muted); }
+</style></head><body>
+<h1>Lineage tree</h1><p class="sub">Element 2 - full lineage, with fossils you can click and resurrect.</p>
+<div class="card"><h2 style="margin-top:0">Lineage tree</h2><p class="note">Generation 2 is one parent and four first-generation candidates; the row below is the separate six-generation run. Dashed boxes are extinct lines, dotted orange boxes are fossils you can click.</p><div class="tree"><div class="row"><div class="node gen0">gen0<br><span class="tag">12 rules · block 0.89</span></div><span class="arrow">→</span><span class="tag">checkpoint gen2-parent</span></div><div class="row" style="margin-left:28px"><div class="node dead">gen2-a<br><span class="tag">extinct</span><br><span class="tag">threshold</span></div><div class="node fossil" onclick="showFossil('gen2-a')">fossil<br><span class="tag">fossil-gen2-a</span></div><div class="node dead">gen2-b<br><span class="tag">extinct</span><br><span class="tag">rule_weight</span></div><div class="node fossil" onclick="showFossil('gen2-b')">fossil<br><span class="tag">fossil-gen2-b</span></div><div class="node dead">gen2-c<br><span class="tag">extinct</span><br><span class="tag">condition_value</span></div><div class="node fossil" onclick="showFossil('gen2-c')">fossil<br><span class="tag">fossil-gen2-c</span></div><div class="node win">gen2-d<br><span class="tag">winner</span><br><span class="tag">new_rule</span></div></div><div class="row" style="margin-left:56px"><span class="arrow">↓</span><span class="tag">six generations, population 6, seeds 20261213/14/15</span></div><div class="row" style="margin-left:56px"><div class="node ">gen 1<br><span class="tag mono">gen2-c</span><br><span class="tag">val -5486</span></div><div class="node ">gen 2<br><span class="tag mono">x-f4609c40-mabd677</span><br><span class="tag">val -5448</span></div><div class="node ">gen 3<br><span class="tag mono">gen2-c-mf75b18</span><br><span class="tag">val -5353</span></div><div class="node ">gen 4<br><span class="tag mono">gen2-c-mf75b18-m04</span><br><span class="tag">val -5349</span></div><div class="node ">gen 5<br><span class="tag mono">gen2-c-mf75b18-m04</span><br><span class="tag">val -5349</span></div><div class="node win">gen 6<br><span class="tag mono">gen2-c-mf75b18-m04</span><br><span class="tag">val -5228</span></div></div><div class="row" style="margin-left:56px"><div class="node win">median champion<br><span class="tag">seed 20261215 · escalation 8.27%</span></div><div class="node">resurrect gen2-c<br><span class="tag">from fossil-gen2-c · identical hashes</span></div></div></div><div class="panel" id="fossil-panel"><div class="tag">selected fossil</div><h2 style="margin:6px 0 4px">gen2-c</h2><p class="note" style="margin:0 0 8px">Won on selection (-3,608.57) but lost on validation (-4,776.67 vs parent -4,716.67). Cause of death: false positives up 285 to 312 for one extra fraud caught.</p><p class="mono" style="margin:0 0 10px">checkpoint fossil-gen2-c · branch gen2-c</p><button onclick="resurrect()">Resurrect fossil</button><div id="resurrect-out" style="display:none; margin-top:12px" class="note"><b>Branch gen2-resurrect-c created from fossil-gen2-c.</b><br>The evaluator was run again on that branch:<br><span class="mono">51bb8e1195d929806341b71671ca6d7949e1b6b4deab99f2944c6f0372ee3881  selection (original = resurrected)</span><br><span class="mono">897d9e77bc9068bef0635cd8ad538055b81fbe523838158a04037fff0194d493  validation (original = resurrected)</span><br>Same decisions, same scores, same metrics. What was resurrected is not a copy of the numbers: it is the agent running again.</div></div></div>
+<div class="footer">Mitosis · Archil Holiday Hackathon · data dari run Archil (lihat results/)</div>
+<script>
+function showFossil(name){document.getElementById('fossil-panel').style.display='block';}
+function resurrect(){document.getElementById('resurrect-out').style.display='block';}
+</script></body></html>

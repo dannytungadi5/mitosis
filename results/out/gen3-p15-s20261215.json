@@ -1,0 +1,2180 @@
+{
+ "dead_total": [
+  {
+   "generation": 1,
+   "genome": "gen2-a",
+   "metrics": {
+    "cost_per_1k": 4416.071429,
+    "escalate": 835,
+    "escalation_rate": 0.059643,
+    "f1": 0.138776,
+    "fitness": -4416.071429,
+    "fn": 73,
+    "fp": 512,
+    "precision": 0.090586,
+    "recall": 0.296512,
+    "tp": 51
+   },
+   "origin": {
+    "from": "gen2-a",
+    "kind": "founder"
+   },
+   "reason": "Kalah karena false positive: +22 transaksi sah diblokir, sementara fraud yang tertangkap -6. Biaya lebih mahal $126.07/1k."
+  },
+  {
+   "generation": 1,
+   "genome": "gen2-d",
+   "metrics": {
+    "cost_per_1k": 4474.642857,
+    "escalate": 1168,
+    "escalation_rate": 0.083429,
+    "f1": 0.147147,
+    "fitness": -4474.642857,
+    "fn": 68,
+    "fp": 445,
+    "precision": 0.09919,
+    "recall": 0.284884,
+    "tp": 49
+   },
+   "origin": {
+    "from": "gen2-d",
+    "kind": "founder"
+   },
+   "reason": "Kalah karena melewatkan fraud: +1 fraud lolos tanpa blokir, biaya lebih mahal $184.64/1k."
+  },
+  {
+   "generation": 2,
+   "genome": "x-f4609c40-mabd677-me4082d",
+   "metrics": {
+    "cost_per_1k": 4305.0,
+    "escalate": 1008,
+    "escalation_rate": 0.072,
+    "f1": 0.15873,
+    "fitness": -4305.0,
+    "fn": 67,
+    "fp": 466,
+    "precision": 0.105566,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "description": "tambah rule c5_low_similarity_no_cards",
+    "kind": "mutation",
+    "operation": "add_rule",
+    "parent": "x-f4609c40-mabd677"
+   },
+   "reason": "Kalah karena false positive: +14 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $49.64/1k."
+  },
+  {
+   "generation": 2,
+   "genome": "x-f4609c40-m32ec7b",
+   "metrics": {
+    "cost_per_1k": 4339.642857,
+    "escalate": 977,
+    "escalation_rate": 0.069786,
+    "f1": 0.150479,
+    "fitness": -4339.642857,
+    "fn": 67,
+    "fp": 504,
+    "precision": 0.09839,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "description": "tambah rule c5_low_similarity_no_cards",
+    "kind": "mutation",
+    "operation": "add_rule",
+    "parent": "x-f4609c40"
+   },
+   "reason": "Kalah karena false positive: +52 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $84.29/1k."
+  },
+  {
+   "generation": 2,
+   "genome": "gen2-b-m4512ee",
+   "metrics": {
+    "cost_per_1k": 4373.214286,
+    "escalate": 930,
+    "escalation_rate": 0.066429,
+    "f1": 0.144615,
+    "fitness": -4373.214286,
+    "fn": 73,
+    "fp": 431,
+    "precision": 0.098326,
+    "recall": 0.273256,
+    "tp": 47
+   },
+   "origin": {
+    "description": "r07_no_bank_history_high_risk: bank_months_count 0.0 -> 0.0",
+    "kind": "mutation",
+    "operation": "condition",
+    "parent": "gen2-b"
+   },
+   "reason": "Kalah karena melewatkan fraud: +6 fraud lolos tanpa blokir, biaya lebih mahal $117.86/1k."
+  },
+  {
+   "generation": 3,
+   "genome": "x-16beb1b1",
+   "metrics": {
+    "cost_per_1k": 4300.714286,
+    "escalate": 964,
+    "escalation_rate": 0.068857,
+    "f1": 0.153417,
+    "fitness": -4300.714286,
+    "fn": 67,
+    "fp": 490,
+    "precision": 0.100917,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "kind": "crossover",
+    "parents": [
+     "gen2-c",
+     "gen2-b"
+    ],
+    "rule_origin": {
+     "r01_low_similarity_high_risk": "gen2-c",
+     "r02_housing_ba_foreign": "gen2-c",
+     "r03_windows_high_risk": "gen2-b",
+     "r04_no_keepalive_high_risk": "gen2-c",
+     "r05_housing_ba_high_risk": "gen2-c",
+     "r06_paytype_ac_high_risk": "gen2-c",
+     "r07_no_bank_history_high_risk": "gen2-b",
+     "r08_housing_ba_low_similarity": "gen2-b",
+     "r09_home_invalid_high_risk": "gen2-c",
+     "r10_no_other_cards_high_risk": "gen2-b",
+     "r11_housing_ba_paytype_ac": "gen2-b",
+     "r12_housing_ba_no_keepalive": "gen2-b"
+    },
+    "thresholds_from": "gen2-c"
+   },
+   "reason": "Kalah karena false positive: +66 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $109.29/1k."
+  },
+  {
+   "generation": 3,
+   "genome": "x-f4609c40-mada73d",
+   "metrics": {
+    "cost_per_1k": 4300.714286,
+    "escalate": 964,
+    "escalation_rate": 0.068857,
+    "f1": 0.153417,
+    "fitness": -4300.714286,
+    "fn": 67,
+    "fp": 490,
+    "precision": 0.100917,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "description": "bobot r03_windows_high_risk 0.546 -> 0.710",
+    "kind": "mutation",
+    "operation": "weight",
+    "parent": "x-f4609c40"
+   },
+   "reason": "Kalah karena false positive: +66 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $109.29/1k."
+  },
+  {
+   "generation": 3,
+   "genome": "x-f4609c40-mabd677-me42788",
+   "metrics": {
+    "cost_per_1k": 4323.214286,
+    "escalate": 995,
+    "escalation_rate": 0.071071,
+    "f1": 0.165035,
+    "fitness": -4323.214286,
+    "fn": 67,
+    "fp": 484,
+    "precision": 0.108656,
+    "recall": 0.343023,
+    "tp": 59
+   },
+   "origin": {
+    "description": "r06_paytype_ac_high_risk: credit_risk_score 250.0 -> 212.5",
+    "kind": "mutation",
+    "operation": "condition",
+    "parent": "x-f4609c40-mabd677"
+   },
+   "reason": "Kalah karena false positive: +60 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $131.79/1k."
+  },
+  {
+   "generation": 4,
+   "genome": "x-f4609c40-mabd677",
+   "metrics": {
+    "cost_per_1k": 4255.357143,
+    "escalate": 985,
+    "escalation_rate": 0.070357,
+    "f1": 0.162003,
+    "fitness": -4255.357143,
+    "fn": 67,
+    "fp": 452,
+    "precision": 0.108481,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "description": "hapus rule r07_no_bank_history_high_risk",
+    "kind": "mutation",
+    "operation": "remove_rule",
+    "parent": "x-f4609c40"
+   },
+   "reason": "Kalah karena false positive: +36 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $70.71/1k."
+  },
+  {
+   "generation": 4,
+   "genome": "gen2-c",
+   "metrics": {
+    "cost_per_1k": 4290.0,
+    "escalate": 954,
+    "escalation_rate": 0.068143,
+    "f1": 0.153417,
+    "fitness": -4290.0,
+    "fn": 67,
+    "fp": 490,
+    "precision": 0.100917,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "from": "gen2-c",
+    "kind": "founder"
+   },
+   "reason": "Kalah karena false positive: +74 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $105.36/1k."
+  },
+  {
+   "generation": 4,
+   "genome": "gen2-c-m40f526",
+   "metrics": {
+    "cost_per_1k": 4290.0,
+    "escalate": 954,
+    "escalation_rate": 0.068143,
+    "f1": 0.153417,
+    "fitness": -4290.0,
+    "fn": 67,
+    "fp": 490,
+    "precision": 0.100917,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.715",
+    "kind": "mutation",
+    "operation": "weight",
+    "parent": "gen2-c"
+   },
+   "reason": "Kalah karena false positive: +74 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $105.36/1k."
+  },
+  {
+   "generation": 5,
+   "genome": "x-049b6c65-m0d96b1",
+   "metrics": {
+    "cost_per_1k": 4237.142857,
+    "escalate": 903,
+    "escalation_rate": 0.0645,
+    "f1": 0.150628,
+    "fitness": -4237.142857,
+    "fn": 67,
+    "fp": 491,
+    "precision": 0.099083,
+    "recall": 0.313953,
+    "tp": 54
+   },
+   "origin": {
+    "description": "ambang blokir 0.89 -> 0.86",
+    "kind": "mutation",
+    "operation": "threshold",
+    "parent": "x-049b6c65"
+   },
+   "reason": "Kalah karena false positive: +75 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $52.50/1k."
+  },
+  {
+   "generation": 5,
+   "genome": "gen2-c-mf75b18-m049b6c-m888e92",
+   "metrics": {
+    "cost_per_1k": 4240.357143,
+    "escalate": 896,
+    "escalation_rate": 0.064,
+    "f1": 0.151934,
+    "fitness": -4240.357143,
+    "fn": 67,
+    "fp": 497,
+    "precision": 0.099638,
+    "recall": 0.319767,
+    "tp": 55
+   },
+   "origin": {
+    "description": "ambang blokir 0.89 -> 0.84",
+    "kind": "mutation",
+    "operation": "threshold",
+    "parent": "gen2-c-mf75b18-m049b6c"
+   },
+   "reason": "Kalah karena false positive: +81 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $55.71/1k."
+  },
+  {
+   "generation": 5,
+   "genome": "x-f75b181c-m6e9950",
+   "metrics": {
+    "cost_per_1k": 4443.928571,
+    "escalate": 1396,
+    "escalation_rate": 0.099714,
+    "f1": 0.156805,
+    "fitness": -4443.928571,
+    "fn": 60,
+    "fp": 451,
+    "precision": 0.105159,
+    "recall": 0.30814,
+    "tp": 53
+   },
+   "origin": {
+    "description": "bobot r12_housing_ba_no_keepalive 0.495 -> 0.594",
+    "kind": "mutation",
+    "operation": "weight",
+    "parent": "x-f75b181c"
+   },
+   "reason": "Kalah karena false positive: +35 transaksi sah diblokir, sementara fraud yang tertangkap +7. Biaya lebih mahal $259.29/1k."
+  },
+  {
+   "generation": 6,
+   "genome": "gen2-c-mf75b18-ma7c32e",
+   "metrics": {
+    "cost_per_1k": 4189.285714,
+    "escalate": 975,
+    "escalation_rate": 0.069643,
+    "f1": 0.164087,
+    "fitness": -4189.285714,
+    "fn": 67,
+    "fp": 421,
+    "precision": 0.111814,
+    "recall": 0.30814,
+    "tp": 53
+   },
+   "origin": {
+    "description": "r01_low_similarity_high_risk: name_email_similarity 0.1 -> 0.085",
+    "kind": "mutation",
+    "operation": "condition",
+    "parent": "gen2-c-mf75b18"
+   },
+   "reason": "Kalah karena false positive: +169 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $105.71/1k."
+  },
+  {
+   "generation": 6,
+   "genome": "gen2-c-mf75b18",
+   "metrics": {
+    "cost_per_1k": 4191.428571,
+    "escalate": 972,
+    "escalation_rate": 0.069429,
+    "f1": 0.163328,
+    "fitness": -4191.428571,
+    "fn": 67,
+    "fp": 424,
+    "precision": 0.111111,
+    "recall": 0.30814,
+    "tp": 53
+   },
+   "origin": {
+    "description": "hapus rule r09_home_invalid_high_risk",
+    "kind": "mutation",
+    "operation": "remove_rule",
+    "parent": "gen2-c"
+   },
+   "reason": "Kalah karena false positive: +172 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $107.86/1k."
+  },
+  {
+   "generation": 6,
+   "genome": "gen2-c-mf75b18-m85a192",
+   "metrics": {
+    "cost_per_1k": 4206.428571,
+    "escalate": 851,
+    "escalation_rate": 0.060786,
+    "f1": 0.151463,
+    "fitness": -4206.428571,
+    "fn": 74,
+    "fp": 365,
+    "precision": 0.107579,
+    "recall": 0.255814,
+    "tp": 44
+   },
+   "origin": {
+    "description": "hapus rule r11_housing_ba_paytype_ac",
+    "kind": "mutation",
+    "operation": "remove_rule",
+    "parent": "gen2-c-mf75b18"
+   },
+   "reason": "Kalah karena false positive: +113 transaksi sah diblokir, sementara fraud yang tertangkap -7. Biaya lebih mahal $122.86/1k."
+  }
+ ],
+ "escalation_cost": 15.0,
+ "generations": [
+  {
+   "champion": {
+    "genome": "gen2-c",
+    "selection": {
+     "cost_per_1k": 4290.0,
+     "escalate": 954,
+     "escalation_rate": 0.068143,
+     "f1": 0.153417,
+     "fitness": -4290.0,
+     "fn": 67,
+     "fp": 490,
+     "precision": 0.100917,
+     "recall": 0.319767,
+     "tp": 55
+    },
+    "validation": {
+     "cost_per_1k": 5485.555556,
+     "escalate": 638,
+     "escalation_rate": 0.070889,
+     "f1": 0.111359,
+     "fitness": -5485.555556,
+     "fn": 64,
+     "fp": 312,
+     "precision": 0.074184,
+     "recall": 0.223214,
+     "tp": 25
+    }
+   },
+   "children": [
+    {
+     "genome": "gen2-c-m40f526",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.715",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-b-m4512ee",
+     "origin": {
+      "description": "r07_no_bank_history_high_risk: bank_months_count 0.0 -> 0.0",
+      "kind": "mutation",
+      "operation": "condition",
+      "parent": "gen2-b"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    },
+    {
+     "genome": "x-16beb1b1",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "gen2-c",
+       "gen2-b"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "gen2-c",
+       "r02_housing_ba_foreign": "gen2-c",
+       "r03_windows_high_risk": "gen2-b",
+       "r04_no_keepalive_high_risk": "gen2-c",
+       "r05_housing_ba_high_risk": "gen2-c",
+       "r06_paytype_ac_high_risk": "gen2-c",
+       "r07_no_bank_history_high_risk": "gen2-b",
+       "r08_housing_ba_low_similarity": "gen2-b",
+       "r09_home_invalid_high_risk": "gen2-c",
+       "r10_no_other_cards_high_risk": "gen2-b",
+       "r11_housing_ba_paytype_ac": "gen2-b",
+       "r12_housing_ba_no_keepalive": "gen2-b"
+      },
+      "thresholds_from": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4300.714286,
+      "escalate": 964,
+      "escalation_rate": 0.068857,
+      "f1": 0.153417,
+      "fitness": -4300.714286,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "x-f4609c40-mabd677",
+     "origin": {
+      "description": "hapus rule r07_no_bank_history_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "x-f4609c40"
+     },
+     "selection": {
+      "cost_per_1k": 4255.357143,
+      "escalate": 985,
+      "escalation_rate": 0.070357,
+      "f1": 0.162003,
+      "fitness": -4255.357143,
+      "fn": 67,
+      "fp": 452,
+      "precision": 0.108481,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    }
+   ],
+   "crossover_example": {
+    "genome": "x-16beb1b1",
+    "parents": [
+     "gen2-c",
+     "gen2-b"
+    ],
+    "rule_origin": {
+     "r01_low_similarity_high_risk": "gen2-c",
+     "r02_housing_ba_foreign": "gen2-c",
+     "r03_windows_high_risk": "gen2-b",
+     "r04_no_keepalive_high_risk": "gen2-c",
+     "r05_housing_ba_high_risk": "gen2-c",
+     "r06_paytype_ac_high_risk": "gen2-c",
+     "r07_no_bank_history_high_risk": "gen2-b",
+     "r08_housing_ba_low_similarity": "gen2-b",
+     "r09_home_invalid_high_risk": "gen2-c",
+     "r10_no_other_cards_high_risk": "gen2-b",
+     "r11_housing_ba_paytype_ac": "gen2-b",
+     "r12_housing_ba_no_keepalive": "gen2-b"
+    },
+    "thresholds_from": "gen2-c"
+   },
+   "dead": [
+    {
+     "genome": "gen2-a",
+     "reason": "Kalah karena false positive: +22 transaksi sah diblokir, sementara fraud yang tertangkap -6. Biaya lebih mahal $126.07/1k."
+    },
+    {
+     "genome": "gen2-d",
+     "reason": "Kalah karena melewatkan fraud: +1 fraud lolos tanpa blokir, biaya lebih mahal $184.64/1k."
+    }
+   ],
+   "distance_champion_vs_diverse": 2,
+   "diversity_kept": "gen2-b",
+   "generation": 1,
+   "population": [
+    {
+     "genome": "gen2-c",
+     "origin": {
+      "from": "gen2-c",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-b",
+     "origin": {
+      "from": "gen2-b",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    },
+    {
+     "genome": "gen2-a",
+     "origin": {
+      "from": "gen2-a",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4416.071429,
+      "escalate": 835,
+      "escalation_rate": 0.059643,
+      "f1": 0.138776,
+      "fitness": -4416.071429,
+      "fn": 73,
+      "fp": 512,
+      "precision": 0.090586,
+      "recall": 0.296512,
+      "tp": 51
+     }
+    },
+    {
+     "genome": "gen2-d",
+     "origin": {
+      "from": "gen2-d",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4474.642857,
+      "escalate": 1168,
+      "escalation_rate": 0.083429,
+      "f1": 0.147147,
+      "fitness": -4474.642857,
+      "fn": 68,
+      "fp": 445,
+      "precision": 0.09919,
+      "recall": 0.284884,
+      "tp": 49
+     }
+    }
+   ]
+  },
+  {
+   "champion": {
+    "genome": "x-f4609c40-mabd677",
+    "selection": {
+     "cost_per_1k": 4255.357143,
+     "escalate": 985,
+     "escalation_rate": 0.070357,
+     "f1": 0.162003,
+     "fitness": -4255.357143,
+     "fn": 67,
+     "fp": 452,
+     "precision": 0.108481,
+     "recall": 0.319767,
+     "tp": 55
+    },
+    "validation": {
+     "cost_per_1k": 5447.777778,
+     "escalate": 667,
+     "escalation_rate": 0.074111,
+     "f1": 0.119617,
+     "fitness": -5447.777778,
+     "fn": 64,
+     "fp": 281,
+     "precision": 0.081699,
+     "recall": 0.223214,
+     "tp": 25
+    }
+   },
+   "children": [
+    {
+     "genome": "x-f4609c40-mabd677-me4082d",
+     "origin": {
+      "description": "tambah rule c5_low_similarity_no_cards",
+      "kind": "mutation",
+      "operation": "add_rule",
+      "parent": "x-f4609c40-mabd677"
+     },
+     "selection": {
+      "cost_per_1k": 4305.0,
+      "escalate": 1008,
+      "escalation_rate": 0.072,
+      "f1": 0.15873,
+      "fitness": -4305.0,
+      "fn": 67,
+      "fp": 466,
+      "precision": 0.105566,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18",
+     "origin": {
+      "description": "hapus rule r09_home_invalid_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4191.428571,
+      "escalate": 972,
+      "escalation_rate": 0.069429,
+      "f1": 0.163328,
+      "fitness": -4191.428571,
+      "fn": 67,
+      "fp": 424,
+      "precision": 0.111111,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "x-f4609c40",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "x-f4609c40-mabd677",
+       "gen2-c"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "x-f4609c40-mabd677",
+       "r02_housing_ba_foreign": "x-f4609c40-mabd677",
+       "r03_windows_high_risk": "x-f4609c40-mabd677",
+       "r04_no_keepalive_high_risk": "x-f4609c40-mabd677",
+       "r05_housing_ba_high_risk": "gen2-c",
+       "r06_paytype_ac_high_risk": "gen2-c",
+       "r07_no_bank_history_high_risk": "gen2-c",
+       "r08_housing_ba_low_similarity": "gen2-c",
+       "r09_home_invalid_high_risk": "gen2-c",
+       "r10_no_other_cards_high_risk": "gen2-c",
+       "r11_housing_ba_paytype_ac": "x-f4609c40-mabd677",
+       "r12_housing_ba_no_keepalive": "gen2-c"
+      },
+      "thresholds_from": "x-f4609c40-mabd677"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "x-f4609c40-m32ec7b",
+     "origin": {
+      "description": "tambah rule c5_low_similarity_no_cards",
+      "kind": "mutation",
+      "operation": "add_rule",
+      "parent": "x-f4609c40"
+     },
+     "selection": {
+      "cost_per_1k": 4339.642857,
+      "escalate": 977,
+      "escalation_rate": 0.069786,
+      "f1": 0.150479,
+      "fitness": -4339.642857,
+      "fn": 67,
+      "fp": 504,
+      "precision": 0.09839,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    }
+   ],
+   "crossover_example": {
+    "genome": "x-f4609c40",
+    "parents": [
+     "x-f4609c40-mabd677",
+     "gen2-c"
+    ],
+    "rule_origin": {
+     "r01_low_similarity_high_risk": "x-f4609c40-mabd677",
+     "r02_housing_ba_foreign": "x-f4609c40-mabd677",
+     "r03_windows_high_risk": "x-f4609c40-mabd677",
+     "r04_no_keepalive_high_risk": "x-f4609c40-mabd677",
+     "r05_housing_ba_high_risk": "gen2-c",
+     "r06_paytype_ac_high_risk": "gen2-c",
+     "r07_no_bank_history_high_risk": "gen2-c",
+     "r08_housing_ba_low_similarity": "gen2-c",
+     "r09_home_invalid_high_risk": "gen2-c",
+     "r10_no_other_cards_high_risk": "gen2-c",
+     "r11_housing_ba_paytype_ac": "x-f4609c40-mabd677",
+     "r12_housing_ba_no_keepalive": "gen2-c"
+    },
+    "thresholds_from": "x-f4609c40-mabd677"
+   },
+   "dead": [
+    {
+     "genome": "x-f4609c40-mabd677-me4082d",
+     "reason": "Kalah karena false positive: +14 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $49.64/1k."
+    },
+    {
+     "genome": "x-f4609c40-m32ec7b",
+     "reason": "Kalah karena false positive: +52 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $84.29/1k."
+    },
+    {
+     "genome": "gen2-b-m4512ee",
+     "reason": "Kalah karena melewatkan fraud: +6 fraud lolos tanpa blokir, biaya lebih mahal $117.86/1k."
+    }
+   ],
+   "distance_champion_vs_diverse": 3,
+   "diversity_kept": "gen2-b",
+   "generation": 2,
+   "population": [
+    {
+     "genome": "x-f4609c40-mabd677",
+     "origin": {
+      "description": "hapus rule r07_no_bank_history_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "x-f4609c40"
+     },
+     "selection": {
+      "cost_per_1k": 4255.357143,
+      "escalate": 985,
+      "escalation_rate": 0.070357,
+      "f1": 0.162003,
+      "fitness": -4255.357143,
+      "fn": 67,
+      "fp": 452,
+      "precision": 0.108481,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c",
+     "origin": {
+      "from": "gen2-c",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c-m40f526",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.715",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "x-16beb1b1",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "gen2-c",
+       "gen2-b"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "gen2-c",
+       "r02_housing_ba_foreign": "gen2-c",
+       "r03_windows_high_risk": "gen2-b",
+       "r04_no_keepalive_high_risk": "gen2-c",
+       "r05_housing_ba_high_risk": "gen2-c",
+       "r06_paytype_ac_high_risk": "gen2-c",
+       "r07_no_bank_history_high_risk": "gen2-b",
+       "r08_housing_ba_low_similarity": "gen2-b",
+       "r09_home_invalid_high_risk": "gen2-c",
+       "r10_no_other_cards_high_risk": "gen2-b",
+       "r11_housing_ba_paytype_ac": "gen2-b",
+       "r12_housing_ba_no_keepalive": "gen2-b"
+      },
+      "thresholds_from": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4300.714286,
+      "escalate": 964,
+      "escalation_rate": 0.068857,
+      "f1": 0.153417,
+      "fitness": -4300.714286,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-b",
+     "origin": {
+      "from": "gen2-b",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    },
+    {
+     "genome": "gen2-b-m4512ee",
+     "origin": {
+      "description": "r07_no_bank_history_high_risk: bank_months_count 0.0 -> 0.0",
+      "kind": "mutation",
+      "operation": "condition",
+      "parent": "gen2-b"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    }
+   ]
+  },
+  {
+   "champion": {
+    "genome": "gen2-c-mf75b18",
+    "selection": {
+     "cost_per_1k": 4191.428571,
+     "escalate": 972,
+     "escalation_rate": 0.069429,
+     "f1": 0.163328,
+     "fitness": -4191.428571,
+     "fn": 67,
+     "fp": 424,
+     "precision": 0.111111,
+     "recall": 0.30814,
+     "tp": 53
+    },
+    "validation": {
+     "cost_per_1k": 5352.777778,
+     "escalate": 615,
+     "escalation_rate": 0.068333,
+     "f1": 0.120482,
+     "fitness": -5352.777778,
+     "fn": 64,
+     "fp": 278,
+     "precision": 0.082508,
+     "recall": 0.223214,
+     "tp": 25
+    }
+   },
+   "children": [
+    {
+     "genome": "gen2-c-mf75b18-m049b6c",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.440",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4184.642857,
+      "escalate": 979,
+      "escalation_rate": 0.069929,
+      "f1": 0.165367,
+      "fitness": -4184.642857,
+      "fn": 67,
+      "fp": 416,
+      "precision": 0.113006,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "x-f4609c40-mabd677-me42788",
+     "origin": {
+      "description": "r06_paytype_ac_high_risk: credit_risk_score 250.0 -> 212.5",
+      "kind": "mutation",
+      "operation": "condition",
+      "parent": "x-f4609c40-mabd677"
+     },
+     "selection": {
+      "cost_per_1k": 4323.214286,
+      "escalate": 995,
+      "escalation_rate": 0.071071,
+      "f1": 0.165035,
+      "fitness": -4323.214286,
+      "fn": 67,
+      "fp": 484,
+      "precision": 0.108656,
+      "recall": 0.343023,
+      "tp": 59
+     }
+    },
+    {
+     "genome": "x-f4609c40",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "gen2-c-mf75b18",
+       "x-f4609c40-mabd677"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "gen2-c-mf75b18",
+       "r02_housing_ba_foreign": "gen2-c-mf75b18",
+       "r03_windows_high_risk": "x-f4609c40-mabd677",
+       "r04_no_keepalive_high_risk": "x-f4609c40-mabd677",
+       "r05_housing_ba_high_risk": "x-f4609c40-mabd677",
+       "r06_paytype_ac_high_risk": "gen2-c-mf75b18",
+       "r07_no_bank_history_high_risk": "gen2-c-mf75b18",
+       "r08_housing_ba_low_similarity": "x-f4609c40-mabd677",
+       "r09_home_invalid_high_risk": "x-f4609c40-mabd677",
+       "r10_no_other_cards_high_risk": "x-f4609c40-mabd677",
+       "r11_housing_ba_paytype_ac": "x-f4609c40-mabd677",
+       "r12_housing_ba_no_keepalive": "x-f4609c40-mabd677"
+      },
+      "thresholds_from": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "x-f4609c40-mada73d",
+     "origin": {
+      "description": "bobot r03_windows_high_risk 0.546 -> 0.710",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "x-f4609c40"
+     },
+     "selection": {
+      "cost_per_1k": 4300.714286,
+      "escalate": 964,
+      "escalation_rate": 0.068857,
+      "f1": 0.153417,
+      "fitness": -4300.714286,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    }
+   ],
+   "crossover_example": {
+    "genome": "x-f4609c40",
+    "parents": [
+     "gen2-c-mf75b18",
+     "x-f4609c40-mabd677"
+    ],
+    "rule_origin": {
+     "r01_low_similarity_high_risk": "gen2-c-mf75b18",
+     "r02_housing_ba_foreign": "gen2-c-mf75b18",
+     "r03_windows_high_risk": "x-f4609c40-mabd677",
+     "r04_no_keepalive_high_risk": "x-f4609c40-mabd677",
+     "r05_housing_ba_high_risk": "x-f4609c40-mabd677",
+     "r06_paytype_ac_high_risk": "gen2-c-mf75b18",
+     "r07_no_bank_history_high_risk": "gen2-c-mf75b18",
+     "r08_housing_ba_low_similarity": "x-f4609c40-mabd677",
+     "r09_home_invalid_high_risk": "x-f4609c40-mabd677",
+     "r10_no_other_cards_high_risk": "x-f4609c40-mabd677",
+     "r11_housing_ba_paytype_ac": "x-f4609c40-mabd677",
+     "r12_housing_ba_no_keepalive": "x-f4609c40-mabd677"
+    },
+    "thresholds_from": "gen2-c-mf75b18"
+   },
+   "dead": [
+    {
+     "genome": "x-16beb1b1",
+     "reason": "Kalah karena false positive: +66 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $109.29/1k."
+    },
+    {
+     "genome": "x-f4609c40-mada73d",
+     "reason": "Kalah karena false positive: +66 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $109.29/1k."
+    },
+    {
+     "genome": "x-f4609c40-mabd677-me42788",
+     "reason": "Kalah karena false positive: +60 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $131.79/1k."
+    }
+   ],
+   "distance_champion_vs_diverse": 3,
+   "diversity_kept": "gen2-b",
+   "generation": 3,
+   "population": [
+    {
+     "genome": "gen2-c-mf75b18",
+     "origin": {
+      "description": "hapus rule r09_home_invalid_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4191.428571,
+      "escalate": 972,
+      "escalation_rate": 0.069429,
+      "f1": 0.163328,
+      "fitness": -4191.428571,
+      "fn": 67,
+      "fp": 424,
+      "precision": 0.111111,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "x-f4609c40-mabd677",
+     "origin": {
+      "description": "hapus rule r07_no_bank_history_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "x-f4609c40"
+     },
+     "selection": {
+      "cost_per_1k": 4255.357143,
+      "escalate": 985,
+      "escalation_rate": 0.070357,
+      "f1": 0.162003,
+      "fitness": -4255.357143,
+      "fn": 67,
+      "fp": 452,
+      "precision": 0.108481,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c",
+     "origin": {
+      "from": "gen2-c",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c-m40f526",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.715",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "x-16beb1b1",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "gen2-c",
+       "gen2-b"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "gen2-c",
+       "r02_housing_ba_foreign": "gen2-c",
+       "r03_windows_high_risk": "gen2-b",
+       "r04_no_keepalive_high_risk": "gen2-c",
+       "r05_housing_ba_high_risk": "gen2-c",
+       "r06_paytype_ac_high_risk": "gen2-c",
+       "r07_no_bank_history_high_risk": "gen2-b",
+       "r08_housing_ba_low_similarity": "gen2-b",
+       "r09_home_invalid_high_risk": "gen2-c",
+       "r10_no_other_cards_high_risk": "gen2-b",
+       "r11_housing_ba_paytype_ac": "gen2-b",
+       "r12_housing_ba_no_keepalive": "gen2-b"
+      },
+      "thresholds_from": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4300.714286,
+      "escalate": 964,
+      "escalation_rate": 0.068857,
+      "f1": 0.153417,
+      "fitness": -4300.714286,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-b",
+     "origin": {
+      "from": "gen2-b",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    }
+   ]
+  },
+  {
+   "champion": {
+    "genome": "gen2-c-mf75b18-m049b6c",
+    "selection": {
+     "cost_per_1k": 4184.642857,
+     "escalate": 979,
+     "escalation_rate": 0.069929,
+     "f1": 0.165367,
+     "fitness": -4184.642857,
+     "fn": 67,
+     "fp": 416,
+     "precision": 0.113006,
+     "recall": 0.30814,
+     "tp": 53
+    },
+    "validation": {
+     "cost_per_1k": 5348.888889,
+     "escalate": 616,
+     "escalation_rate": 0.068444,
+     "f1": 0.121065,
+     "fitness": -5348.888889,
+     "fn": 64,
+     "fp": 276,
+     "precision": 0.083056,
+     "recall": 0.223214,
+     "tp": 25
+    }
+   },
+   "children": [
+    {
+     "genome": "gen2-c-mf75b18-m049b6c-m888e92",
+     "origin": {
+      "description": "ambang blokir 0.89 -> 0.84",
+      "kind": "mutation",
+      "operation": "threshold",
+      "parent": "gen2-c-mf75b18-m049b6c"
+     },
+     "selection": {
+      "cost_per_1k": 4240.357143,
+      "escalate": 896,
+      "escalation_rate": 0.064,
+      "f1": 0.151934,
+      "fitness": -4240.357143,
+      "fn": 67,
+      "fp": 497,
+      "precision": 0.099638,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-m85a192",
+     "origin": {
+      "description": "hapus rule r11_housing_ba_paytype_ac",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4206.428571,
+      "escalate": 851,
+      "escalation_rate": 0.060786,
+      "f1": 0.151463,
+      "fitness": -4206.428571,
+      "fn": 74,
+      "fp": 365,
+      "precision": 0.107579,
+      "recall": 0.255814,
+      "tp": 44
+     }
+    },
+    {
+     "genome": "x-049b6c65",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "gen2-c-mf75b18-m049b6c",
+       "gen2-c-mf75b18"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r02_housing_ba_foreign": "gen2-c-mf75b18-m049b6c",
+       "r03_windows_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r04_no_keepalive_high_risk": "gen2-c-mf75b18",
+       "r05_housing_ba_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r06_paytype_ac_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r07_no_bank_history_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r08_housing_ba_low_similarity": "gen2-c-mf75b18-m049b6c",
+       "r10_no_other_cards_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r11_housing_ba_paytype_ac": "gen2-c-mf75b18-m049b6c",
+       "r12_housing_ba_no_keepalive": "gen2-c-mf75b18"
+      },
+      "thresholds_from": "gen2-c-mf75b18-m049b6c"
+     },
+     "selection": {
+      "cost_per_1k": 4184.642857,
+      "escalate": 979,
+      "escalation_rate": 0.069929,
+      "f1": 0.165367,
+      "fitness": -4184.642857,
+      "fn": 67,
+      "fp": 416,
+      "precision": 0.113006,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "x-049b6c65-m0d96b1",
+     "origin": {
+      "description": "ambang blokir 0.89 -> 0.86",
+      "kind": "mutation",
+      "operation": "threshold",
+      "parent": "x-049b6c65"
+     },
+     "selection": {
+      "cost_per_1k": 4237.142857,
+      "escalate": 903,
+      "escalation_rate": 0.0645,
+      "f1": 0.150628,
+      "fitness": -4237.142857,
+      "fn": 67,
+      "fp": 491,
+      "precision": 0.099083,
+      "recall": 0.313953,
+      "tp": 54
+     }
+    }
+   ],
+   "crossover_example": {
+    "genome": "x-049b6c65",
+    "parents": [
+     "gen2-c-mf75b18-m049b6c",
+     "gen2-c-mf75b18"
+    ],
+    "rule_origin": {
+     "r01_low_similarity_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r02_housing_ba_foreign": "gen2-c-mf75b18-m049b6c",
+     "r03_windows_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r04_no_keepalive_high_risk": "gen2-c-mf75b18",
+     "r05_housing_ba_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r06_paytype_ac_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r07_no_bank_history_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r08_housing_ba_low_similarity": "gen2-c-mf75b18-m049b6c",
+     "r10_no_other_cards_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r11_housing_ba_paytype_ac": "gen2-c-mf75b18-m049b6c",
+     "r12_housing_ba_no_keepalive": "gen2-c-mf75b18"
+    },
+    "thresholds_from": "gen2-c-mf75b18-m049b6c"
+   },
+   "dead": [
+    {
+     "genome": "x-f4609c40-mabd677",
+     "reason": "Kalah karena false positive: +36 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $70.71/1k."
+    },
+    {
+     "genome": "gen2-c",
+     "reason": "Kalah karena false positive: +74 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $105.36/1k."
+    },
+    {
+     "genome": "gen2-c-m40f526",
+     "reason": "Kalah karena false positive: +74 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $105.36/1k."
+    }
+   ],
+   "distance_champion_vs_diverse": 4,
+   "diversity_kept": "gen2-b",
+   "generation": 4,
+   "population": [
+    {
+     "genome": "gen2-c-mf75b18-m049b6c",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.440",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4184.642857,
+      "escalate": 979,
+      "escalation_rate": 0.069929,
+      "f1": 0.165367,
+      "fitness": -4184.642857,
+      "fn": 67,
+      "fp": 416,
+      "precision": 0.113006,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18",
+     "origin": {
+      "description": "hapus rule r09_home_invalid_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4191.428571,
+      "escalate": 972,
+      "escalation_rate": 0.069429,
+      "f1": 0.163328,
+      "fitness": -4191.428571,
+      "fn": 67,
+      "fp": 424,
+      "precision": 0.111111,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "x-f4609c40-mabd677",
+     "origin": {
+      "description": "hapus rule r07_no_bank_history_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "x-f4609c40"
+     },
+     "selection": {
+      "cost_per_1k": 4255.357143,
+      "escalate": 985,
+      "escalation_rate": 0.070357,
+      "f1": 0.162003,
+      "fitness": -4255.357143,
+      "fn": 67,
+      "fp": 452,
+      "precision": 0.108481,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c",
+     "origin": {
+      "from": "gen2-c",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-c-m40f526",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.715",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4290.0,
+      "escalate": 954,
+      "escalation_rate": 0.068143,
+      "f1": 0.153417,
+      "fitness": -4290.0,
+      "fn": 67,
+      "fp": 490,
+      "precision": 0.100917,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-b",
+     "origin": {
+      "from": "gen2-b",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    }
+   ]
+  },
+  {
+   "champion": {
+    "genome": "gen2-c-mf75b18-m049b6c",
+    "selection": {
+     "cost_per_1k": 4184.642857,
+     "escalate": 979,
+     "escalation_rate": 0.069929,
+     "f1": 0.165367,
+     "fitness": -4184.642857,
+     "fn": 67,
+     "fp": 416,
+     "precision": 0.113006,
+     "recall": 0.30814,
+     "tp": 53
+    },
+    "validation": {
+     "cost_per_1k": 5348.888889,
+     "escalate": 616,
+     "escalation_rate": 0.068444,
+     "f1": 0.121065,
+     "fitness": -5348.888889,
+     "fn": 64,
+     "fp": 276,
+     "precision": 0.083056,
+     "recall": 0.223214,
+     "tp": 25
+    }
+   },
+   "children": [
+    {
+     "genome": "gen2-c-mf75b18-m049b6c-mc86a09",
+     "origin": {
+      "description": "ambang blokir 0.89 -> 0.94",
+      "kind": "mutation",
+      "operation": "threshold",
+      "parent": "gen2-c-mf75b18-m049b6c"
+     },
+     "selection": {
+      "cost_per_1k": 4083.571429,
+      "escalate": 1158,
+      "escalation_rate": 0.082714,
+      "f1": 0.164502,
+      "fitness": -4083.571429,
+      "fn": 67,
+      "fp": 252,
+      "precision": 0.131034,
+      "recall": 0.22093,
+      "tp": 38
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-ma7c32e",
+     "origin": {
+      "description": "r01_low_similarity_high_risk: name_email_similarity 0.1 -> 0.085",
+      "kind": "mutation",
+      "operation": "condition",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4189.285714,
+      "escalate": 975,
+      "escalation_rate": 0.069643,
+      "f1": 0.164087,
+      "fitness": -4189.285714,
+      "fn": 67,
+      "fp": 421,
+      "precision": 0.111814,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "x-f75b181c",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "gen2-c-mf75b18-m049b6c",
+       "gen2-c-mf75b18"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "gen2-c-mf75b18",
+       "r02_housing_ba_foreign": "gen2-c-mf75b18-m049b6c",
+       "r03_windows_high_risk": "gen2-c-mf75b18",
+       "r04_no_keepalive_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r05_housing_ba_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r06_paytype_ac_high_risk": "gen2-c-mf75b18",
+       "r07_no_bank_history_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r08_housing_ba_low_similarity": "gen2-c-mf75b18",
+       "r10_no_other_cards_high_risk": "gen2-c-mf75b18",
+       "r11_housing_ba_paytype_ac": "gen2-c-mf75b18",
+       "r12_housing_ba_no_keepalive": "gen2-c-mf75b18-m049b6c"
+      },
+      "thresholds_from": "gen2-c-mf75b18-m049b6c"
+     },
+     "selection": {
+      "cost_per_1k": 4191.428571,
+      "escalate": 972,
+      "escalation_rate": 0.069429,
+      "f1": 0.163328,
+      "fitness": -4191.428571,
+      "fn": 67,
+      "fp": 424,
+      "precision": 0.111111,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "x-f75b181c-m6e9950",
+     "origin": {
+      "description": "bobot r12_housing_ba_no_keepalive 0.495 -> 0.594",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "x-f75b181c"
+     },
+     "selection": {
+      "cost_per_1k": 4443.928571,
+      "escalate": 1396,
+      "escalation_rate": 0.099714,
+      "f1": 0.156805,
+      "fitness": -4443.928571,
+      "fn": 60,
+      "fp": 451,
+      "precision": 0.105159,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    }
+   ],
+   "crossover_example": {
+    "genome": "x-f75b181c",
+    "parents": [
+     "gen2-c-mf75b18-m049b6c",
+     "gen2-c-mf75b18"
+    ],
+    "rule_origin": {
+     "r01_low_similarity_high_risk": "gen2-c-mf75b18",
+     "r02_housing_ba_foreign": "gen2-c-mf75b18-m049b6c",
+     "r03_windows_high_risk": "gen2-c-mf75b18",
+     "r04_no_keepalive_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r05_housing_ba_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r06_paytype_ac_high_risk": "gen2-c-mf75b18",
+     "r07_no_bank_history_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r08_housing_ba_low_similarity": "gen2-c-mf75b18",
+     "r10_no_other_cards_high_risk": "gen2-c-mf75b18",
+     "r11_housing_ba_paytype_ac": "gen2-c-mf75b18",
+     "r12_housing_ba_no_keepalive": "gen2-c-mf75b18-m049b6c"
+    },
+    "thresholds_from": "gen2-c-mf75b18-m049b6c"
+   },
+   "dead": [
+    {
+     "genome": "x-049b6c65-m0d96b1",
+     "reason": "Kalah karena false positive: +75 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $52.50/1k."
+    },
+    {
+     "genome": "gen2-c-mf75b18-m049b6c-m888e92",
+     "reason": "Kalah karena false positive: +81 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $55.71/1k."
+    },
+    {
+     "genome": "x-f75b181c-m6e9950",
+     "reason": "Kalah karena false positive: +35 transaksi sah diblokir, sementara fraud yang tertangkap +7. Biaya lebih mahal $259.29/1k."
+    }
+   ],
+   "distance_champion_vs_diverse": 4,
+   "diversity_kept": "gen2-b",
+   "generation": 5,
+   "population": [
+    {
+     "genome": "gen2-c-mf75b18-m049b6c",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.440",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4184.642857,
+      "escalate": 979,
+      "escalation_rate": 0.069929,
+      "f1": 0.165367,
+      "fitness": -4184.642857,
+      "fn": 67,
+      "fp": 416,
+      "precision": 0.113006,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18",
+     "origin": {
+      "description": "hapus rule r09_home_invalid_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4191.428571,
+      "escalate": 972,
+      "escalation_rate": 0.069429,
+      "f1": 0.163328,
+      "fitness": -4191.428571,
+      "fn": 67,
+      "fp": 424,
+      "precision": 0.111111,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-m85a192",
+     "origin": {
+      "description": "hapus rule r11_housing_ba_paytype_ac",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4206.428571,
+      "escalate": 851,
+      "escalation_rate": 0.060786,
+      "f1": 0.151463,
+      "fitness": -4206.428571,
+      "fn": 74,
+      "fp": 365,
+      "precision": 0.107579,
+      "recall": 0.255814,
+      "tp": 44
+     }
+    },
+    {
+     "genome": "x-049b6c65-m0d96b1",
+     "origin": {
+      "description": "ambang blokir 0.89 -> 0.86",
+      "kind": "mutation",
+      "operation": "threshold",
+      "parent": "x-049b6c65"
+     },
+     "selection": {
+      "cost_per_1k": 4237.142857,
+      "escalate": 903,
+      "escalation_rate": 0.0645,
+      "f1": 0.150628,
+      "fitness": -4237.142857,
+      "fn": 67,
+      "fp": 491,
+      "precision": 0.099083,
+      "recall": 0.313953,
+      "tp": 54
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-m049b6c-m888e92",
+     "origin": {
+      "description": "ambang blokir 0.89 -> 0.84",
+      "kind": "mutation",
+      "operation": "threshold",
+      "parent": "gen2-c-mf75b18-m049b6c"
+     },
+     "selection": {
+      "cost_per_1k": 4240.357143,
+      "escalate": 896,
+      "escalation_rate": 0.064,
+      "f1": 0.151934,
+      "fitness": -4240.357143,
+      "fn": 67,
+      "fp": 497,
+      "precision": 0.099638,
+      "recall": 0.319767,
+      "tp": 55
+     }
+    },
+    {
+     "genome": "gen2-b",
+     "origin": {
+      "from": "gen2-b",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    }
+   ]
+  },
+  {
+   "champion": {
+    "genome": "gen2-c-mf75b18-m049b6c-mc86a09",
+    "selection": {
+     "cost_per_1k": 4083.571429,
+     "escalate": 1158,
+     "escalation_rate": 0.082714,
+     "f1": 0.164502,
+     "fitness": -4083.571429,
+     "fn": 67,
+     "fp": 252,
+     "precision": 0.131034,
+     "recall": 0.22093,
+     "tp": 38
+    },
+    "validation": {
+     "cost_per_1k": 5228.333333,
+     "escalate": 737,
+     "escalation_rate": 0.081889,
+     "f1": 0.136986,
+     "fitness": -5228.333333,
+     "fn": 64,
+     "fp": 160,
+     "precision": 0.111111,
+     "recall": 0.178571,
+     "tp": 20
+    }
+   },
+   "children": [
+    {
+     "genome": "gen2-c-mf75b18-m049b6c-mc86a09-me84670",
+     "origin": {
+      "description": "r03_windows_high_risk: credit_risk_score 250.0 -> 287.5",
+      "kind": "mutation",
+      "operation": "condition",
+      "parent": "gen2-c-mf75b18-m049b6c-mc86a09"
+     },
+     "selection": {
+      "cost_per_1k": 4016.428571,
+      "escalate": 1147,
+      "escalation_rate": 0.081929,
+      "f1": 0.146226,
+      "fitness": -4016.428571,
+      "fn": 67,
+      "fp": 221,
+      "precision": 0.123016,
+      "recall": 0.180233,
+      "tp": 31
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-m049b6c-m693af1",
+     "origin": {
+      "description": "bobot r02_housing_ba_foreign 0.550 -> 0.440",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c-mf75b18-m049b6c"
+     },
+     "selection": {
+      "cost_per_1k": 4163.571429,
+      "escalate": 971,
+      "escalation_rate": 0.069357,
+      "f1": 0.164297,
+      "fitness": -4163.571429,
+      "fn": 67,
+      "fp": 409,
+      "precision": 0.112798,
+      "recall": 0.302326,
+      "tp": 52
+     }
+    },
+    {
+     "genome": "x-c86a0982",
+     "origin": {
+      "kind": "crossover",
+      "parents": [
+       "gen2-c-mf75b18-m049b6c-mc86a09",
+       "gen2-c-mf75b18-m049b6c"
+      ],
+      "rule_origin": {
+       "r01_low_similarity_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r02_housing_ba_foreign": "gen2-c-mf75b18-m049b6c",
+       "r03_windows_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r04_no_keepalive_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r05_housing_ba_high_risk": "gen2-c-mf75b18-m049b6c-mc86a09",
+       "r06_paytype_ac_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r07_no_bank_history_high_risk": "gen2-c-mf75b18-m049b6c",
+       "r08_housing_ba_low_similarity": "gen2-c-mf75b18-m049b6c",
+       "r10_no_other_cards_high_risk": "gen2-c-mf75b18-m049b6c-mc86a09",
+       "r11_housing_ba_paytype_ac": "gen2-c-mf75b18-m049b6c-mc86a09",
+       "r12_housing_ba_no_keepalive": "gen2-c-mf75b18-m049b6c"
+      },
+      "thresholds_from": "gen2-c-mf75b18-m049b6c-mc86a09"
+     },
+     "selection": {
+      "cost_per_1k": 4083.571429,
+      "escalate": 1158,
+      "escalation_rate": 0.082714,
+      "f1": 0.164502,
+      "fitness": -4083.571429,
+      "fn": 67,
+      "fp": 252,
+      "precision": 0.131034,
+      "recall": 0.22093,
+      "tp": 38
+     }
+    },
+    {
+     "genome": "x-c86a0982-mf8f589",
+     "origin": {
+      "description": "tambah rule c1_employment_cc_high_risk",
+      "kind": "mutation",
+      "operation": "add_rule",
+      "parent": "x-c86a0982"
+     },
+     "selection": {
+      "cost_per_1k": 4084.285714,
+      "escalate": 1157,
+      "escalation_rate": 0.082643,
+      "f1": 0.164147,
+      "fitness": -4084.285714,
+      "fn": 67,
+      "fp": 253,
+      "precision": 0.130584,
+      "recall": 0.22093,
+      "tp": 38
+     }
+    }
+   ],
+   "crossover_example": {
+    "genome": "x-c86a0982",
+    "parents": [
+     "gen2-c-mf75b18-m049b6c-mc86a09",
+     "gen2-c-mf75b18-m049b6c"
+    ],
+    "rule_origin": {
+     "r01_low_similarity_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r02_housing_ba_foreign": "gen2-c-mf75b18-m049b6c",
+     "r03_windows_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r04_no_keepalive_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r05_housing_ba_high_risk": "gen2-c-mf75b18-m049b6c-mc86a09",
+     "r06_paytype_ac_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r07_no_bank_history_high_risk": "gen2-c-mf75b18-m049b6c",
+     "r08_housing_ba_low_similarity": "gen2-c-mf75b18-m049b6c",
+     "r10_no_other_cards_high_risk": "gen2-c-mf75b18-m049b6c-mc86a09",
+     "r11_housing_ba_paytype_ac": "gen2-c-mf75b18-m049b6c-mc86a09",
+     "r12_housing_ba_no_keepalive": "gen2-c-mf75b18-m049b6c"
+    },
+    "thresholds_from": "gen2-c-mf75b18-m049b6c-mc86a09"
+   },
+   "dead": [
+    {
+     "genome": "gen2-c-mf75b18-ma7c32e",
+     "reason": "Kalah karena false positive: +169 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $105.71/1k."
+    },
+    {
+     "genome": "gen2-c-mf75b18",
+     "reason": "Kalah karena false positive: +172 transaksi sah diblokir, sementara fraud yang tertangkap +0. Biaya lebih mahal $107.86/1k."
+    },
+    {
+     "genome": "gen2-c-mf75b18-m85a192",
+     "reason": "Kalah karena false positive: +113 transaksi sah diblokir, sementara fraud yang tertangkap -7. Biaya lebih mahal $122.86/1k."
+    }
+   ],
+   "distance_champion_vs_diverse": 4,
+   "diversity_kept": "gen2-b",
+   "generation": 6,
+   "population": [
+    {
+     "genome": "gen2-c-mf75b18-m049b6c-mc86a09",
+     "origin": {
+      "description": "ambang blokir 0.89 -> 0.94",
+      "kind": "mutation",
+      "operation": "threshold",
+      "parent": "gen2-c-mf75b18-m049b6c"
+     },
+     "selection": {
+      "cost_per_1k": 4083.571429,
+      "escalate": 1158,
+      "escalation_rate": 0.082714,
+      "f1": 0.164502,
+      "fitness": -4083.571429,
+      "fn": 67,
+      "fp": 252,
+      "precision": 0.131034,
+      "recall": 0.22093,
+      "tp": 38
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-m049b6c",
+     "origin": {
+      "description": "bobot r01_low_similarity_high_risk 0.550 -> 0.440",
+      "kind": "mutation",
+      "operation": "weight",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4184.642857,
+      "escalate": 979,
+      "escalation_rate": 0.069929,
+      "f1": 0.165367,
+      "fitness": -4184.642857,
+      "fn": 67,
+      "fp": 416,
+      "precision": 0.113006,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-ma7c32e",
+     "origin": {
+      "description": "r01_low_similarity_high_risk: name_email_similarity 0.1 -> 0.085",
+      "kind": "mutation",
+      "operation": "condition",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4189.285714,
+      "escalate": 975,
+      "escalation_rate": 0.069643,
+      "f1": 0.164087,
+      "fitness": -4189.285714,
+      "fn": 67,
+      "fp": 421,
+      "precision": 0.111814,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18",
+     "origin": {
+      "description": "hapus rule r09_home_invalid_high_risk",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c"
+     },
+     "selection": {
+      "cost_per_1k": 4191.428571,
+      "escalate": 972,
+      "escalation_rate": 0.069429,
+      "f1": 0.163328,
+      "fitness": -4191.428571,
+      "fn": 67,
+      "fp": 424,
+      "precision": 0.111111,
+      "recall": 0.30814,
+      "tp": 53
+     }
+    },
+    {
+     "genome": "gen2-c-mf75b18-m85a192",
+     "origin": {
+      "description": "hapus rule r11_housing_ba_paytype_ac",
+      "kind": "mutation",
+      "operation": "remove_rule",
+      "parent": "gen2-c-mf75b18"
+     },
+     "selection": {
+      "cost_per_1k": 4206.428571,
+      "escalate": 851,
+      "escalation_rate": 0.060786,
+      "f1": 0.151463,
+      "fitness": -4206.428571,
+      "fn": 74,
+      "fp": 365,
+      "precision": 0.107579,
+      "recall": 0.255814,
+      "tp": 44
+     }
+    },
+    {
+     "genome": "gen2-b",
+     "origin": {
+      "from": "gen2-b",
+      "kind": "founder"
+     },
+     "selection": {
+      "cost_per_1k": 4373.214286,
+      "escalate": 930,
+      "escalation_rate": 0.066429,
+      "f1": 0.144615,
+      "fitness": -4373.214286,
+      "fn": 73,
+      "fp": 431,
+      "precision": 0.098326,
+      "recall": 0.273256,
+      "tp": 47
+     }
+    }
+   ]
+  }
+ ],
+ "seed": 20261215,
+ "winner": {
+  "genome": "gen2-c-mf75b18-m049b6c-mc86a09",
+  "selection": {
+   "cost_per_1k": 4083.571429,
+   "escalate": 1158,
+   "escalation_rate": 0.082714,
+   "f1": 0.164502,
+   "fitness": -4083.571429,
+   "fn": 67,
+   "fp": 252,
+   "precision": 0.131034,
+   "recall": 0.22093,
+   "tp": 38
+  },
+  "validation": {
+   "cost_per_1k": 5228.333333,
+   "escalate": 737,
+   "escalation_rate": 0.081889,
+   "f1": 0.136986,
+   "fitness": -5228.333333,
+   "fn": 64,
+   "fp": 160,
+   "precision": 0.111111,
+   "recall": 0.178571,
+   "tp": 20
+  }
+ }
+}

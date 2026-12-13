@@ -1,0 +1,14 @@
+{
+ "generation": 5,
+ "population": [
+  "x-347ebc7a-m91f589",
+  "gen2-b",
+  "gen2-c-md35a02-m347ebc-mc9d784-m109618",
+  "x-c9d7840c-m9b53d8",
+  "gen2-c-md35a02-m347ebc-mc9d784",
+  "gen2-c-md35a02-m347ebc"
+ ],
+ "champion": "x-347ebc7a-m91f589",
+ "champion_selection_fitness": -4189.285714,
+ "champion_validation_fitness": -5363.333333
+}

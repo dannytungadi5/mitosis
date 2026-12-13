@@ -1,0 +1,48 @@
+{
+  "confusion": {
+    "false_negative": 65,
+    "false_positive": 285,
+    "true_negative": 8056,
+    "true_positive": 24
+  },
+  "decisions": {
+    "approve": 8121,
+    "approve_fraud": 65,
+    "block": 309,
+    "escalate": 570,
+    "escalate_fraud": 23
+  },
+  "frauds": 112,
+  "genome": "gen2-b",
+  "memory": {
+    "boosted_cases": 1211,
+    "boosted_frauds": 40
+  },
+  "memory_mode": "inherited",
+  "metrics": {
+    "cost_per_1k_rows": 4719.444444,
+    "cost_total": 42475.0,
+    "escalation_rate": 0.063333,
+    "f1": 0.114014,
+    "false_positive_cost": 7125.0,
+    "fitness": -4719.444444,
+    "precision": 0.07767,
+    "recall": 0.214286
+  },
+  "rows": 9000,
+  "rule_hits": {
+    "r01_low_similarity_high_risk": 29,
+    "r02_housing_ba_foreign": 45,
+    "r03_windows_high_risk": 194,
+    "r04_no_keepalive_high_risk": 243,
+    "r05_housing_ba_high_risk": 274,
+    "r06_paytype_ac_high_risk": 151,
+    "r07_no_bank_history_high_risk": 148,
+    "r08_housing_ba_low_similarity": 132,
+    "r09_home_invalid_high_risk": 314,
+    "r10_no_other_cards_high_risk": 389,
+    "r11_housing_ba_paytype_ac": 430,
+    "r12_housing_ba_no_keepalive": 842
+  },
+  "split": "validation"
+}

@@ -1,0 +1,58 @@
+{
+ "decomposition": {
+  "base": 5206.666667,
+  "escalation_delta": 93,
+  "interaction": 103.3333330000005,
+  "memory_effect": -428.88888900000074,
+  "price_effect": 502.2222219999994,
+  "result": 5383.333333
+ },
+ "empty_15": {
+  "cost": 15.0,
+  "cost_per_1k": 5708.888889,
+  "esc": 452,
+  "f1": 0.092632,
+  "fn": 73,
+  "fp": 324,
+  "memory": "empty",
+  "precision": 0.063584,
+  "recall": 0.170543,
+  "tp": 22
+ },
+ "empty_5": {
+  "cost": 5.0,
+  "cost_per_1k": 5206.666667,
+  "esc": 452,
+  "f1": 0.092632,
+  "fn": 73,
+  "fp": 324,
+  "memory": "empty",
+  "precision": 0.063584,
+  "recall": 0.170543,
+  "tp": 22
+ },
+ "inherited_15": {
+  "cost": 15.0,
+  "cost_per_1k": 5383.333333,
+  "esc": 545,
+  "f1": 0.103093,
+  "fn": 64,
+  "fp": 331,
+  "memory": "inherited",
+  "precision": 0.070225,
+  "recall": 0.193798,
+  "tp": 25
+ },
+ "inherited_5": {
+  "cost": 5.0,
+  "cost_per_1k": 4777.777778,
+  "esc": 545,
+  "f1": 0.103093,
+  "fn": 64,
+  "fp": 331,
+  "memory": "inherited",
+  "precision": 0.070225,
+  "recall": 0.193798,
+  "tp": 25
+ }
+}

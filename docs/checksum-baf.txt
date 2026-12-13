@@ -1,0 +1,38 @@
+Dataset provenance check: BAF Base.csv, mirror vs Kaggle original
+====================================================================
+Date: 2026-12-13 (Asia/Makassar)
+Purpose: before publishing any number, prove the file we trained and evaluated on is
+byte-identical to the upstream Kaggle release, not just the same size.
+
+1. Our copy (the one every number in results/ comes from)
+   Path at run time: the working disk and a local copy
+   Bytes: 213,427,735
+   Lines: 1,000,001 (header + 1,000,000 rows)
+   sha256: 7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809
+
+   The same hash is the git-LFS oid of Base.csv in the Hugging Face mirror
+   jAEhEEkIM/operationbench-baf-raw (checked through the HF API), so the local copy was not
+   corrupted in transit. That only proves the mirror is intact, not that the mirror matches
+   Kaggle, which is why step 2 exists.
+
+2. Kaggle original
+   Dataset: sgpjesus/bank-account-fraud-dataset-neurips-2022, version 2
+            (version note: "Update 2023-11-29 - Remove relationship between index and label")
+   Per-file metadata (public endpoint, no login):
+     GET https://www.kaggle.com/api/v1/datasets/list/sgpjesus/bank-account-fraud-dataset-neurips-2022
+     -> Base.csv, totalBytes 213427735, creationDate 2023-11-29T11:32:19.356Z
+   File download (public endpoint; it answers 302 to a signed storage URL, no login needed):
+     GET https://www.kaggle.com/api/v1/datasets/download/sgpjesus/bank-account-fraud-dataset-neurips-2022/Base.csv
+     -> 302 to storage.googleapis.com/kaggle-data-sets/2673949/7082010/compressed/Base.csv.zip
+   Downloaded zip: 86,391,953 bytes. Extracted Base.csv: 213,427,735 bytes.
+   sha256: 7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809
+
+3. Verdict
+   IDENTICAL. Same sha256, same byte count, same line count. The mirror we used is the Kaggle
+   Base.csv of dataset version 2, byte for byte.
+
+4. How to re-check it yourself
+   curl -sSL -o Base.csv.zip \
+     "https://www.kaggle.com/api/v1/datasets/download/sgpjesus/bank-account-fraud-dataset-neurips-2022/Base.csv"
+   unzip -o Base.csv.zip
+   sha256sum Base.csv     # expect 7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809
