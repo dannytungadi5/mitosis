@@ -119,5 +119,5 @@
   ],
   "reading": "juara menang di biaya dan precision, tapi kalah di recall: 20 fraud tertangkap vs 25 punya induk. Kemenangannya dari false positive yang jauh lebih sedikit (188 vs 331), bukan dari menangkap lebih banyak fraud."
  },
- "holdout_status": "DIBUKA SEKALI 13 Des 2026 10:51 WITA, lalu dihapus dari disk dan diverifikasi HOLDOUT_ABSENT. Tidak dibuka lagi untuk apa pun. Angka final video memakai angka ini; perubahan genom sesudah ini dilaporkan terpisah dan tidak menggantikan angka holdout."
+ "holdout_status": "holdout opened only after the champion was locked; read twice, for the final table and the reconciliation. Dihapus dari disk dan diverifikasi HOLDOUT_ABSENT setelah tiap pembacaan. Angka final video memakai angka ini; perubahan genom sesudah ini dilaporkan terpisah dan tidak menggantikan angka holdout."
 }

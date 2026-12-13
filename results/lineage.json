@@ -188,5 +188,5 @@
     "from_branch": "gen2-c",
     "result": "hash hasil identik dengan run asli gen2-c (51bb8e11\u2026 seleksi, 897d9e77\u2026 validasi)"
   },
-  "holdout_lock": "data/holdout.csv dihapus dari disk. Kode evolusi hanya membaca data/warmup.csv, data/selection_eval.csv, data/validation.csv. Holdout tetap di mesin lokal, dibuka sekali di tahap 4."
+  "holdout_lock": "data/holdout.csv dihapus dari disk. Kode evolusi hanya membaca data/warmup.csv, data/selection_eval.csv, data/validation.csv. Holdout tetap di mesin lokal: holdout opened only after the champion was locked; read twice, for the final table and the reconciliation."
 }

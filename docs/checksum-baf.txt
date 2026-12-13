@@ -1,6 +1,6 @@
 Dataset provenance check: BAF Base.csv, mirror vs Kaggle original
 ====================================================================
-Date: 2026-12-13 (Asia/Makassar)
+Date: 2026-12-13 (UTC)
 Purpose: before publishing any number, prove the file we trained and evaluated on is
 byte-identical to the upstream Kaggle release, not just the same size.
 

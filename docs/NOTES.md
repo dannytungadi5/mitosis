@@ -68,7 +68,7 @@ in the stage 1 report.
 - Repeat run of $5 produced a byte-identical record.
 - Full record in `lineage-gen3.json`.
 
-## Final numbers (holdout opened once, 2026-12-13 10:51 WITA)
+## Final numbers (holdout opened only after the champion was locked; read twice, for the final table and the reconciliation; 2026-12-13 02:51 UTC)
 Champion `gen2-c-mf75b18-m049b6c-mc86a09` (median of three seeds at $15 review cost).
 Holdout was uploaded, read once, and deleted from the disk in the same exec; verified absent.
 Final table and the delta against the parent genome are in `lineage-final.json`.
