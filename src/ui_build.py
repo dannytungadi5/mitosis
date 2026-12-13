@@ -55,7 +55,7 @@ def page(title, subtitle, body, extra_js=""):
 <title>%s</title><style>%s</style></head><body>
 <h1>%s</h1><p class="sub">%s</p>
 %s
-<div class="footer">Mitosis · Archil Holiday Hackathon · data dari run Archil (lihat results/)</div>
+<div class="footer">Mitosis · Archil Holiday Hackathon · data from the Archil run (see results/)</div>
 <script>%s</script></body></html>""" % (title, CSS, title, subtitle, body, extra_js)
 
 

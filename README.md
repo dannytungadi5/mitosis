@@ -128,7 +128,7 @@ to 14 Dec 00:00 UTC:
 
 | meter | quantity | cost |
 |---|---|---|
-| serverless tool calls | 20 calls | $0.00 |
+| serverless tool calls | 23 calls | $0.00 |
 | active data | 0.000009223 GiB-months | $0.00 |
 | data transfer | 0 GiB | $0.00 |
 | sandbox memory | 0 GiB-hours | $0.00 |
@@ -136,7 +136,9 @@ to 14 Dec 00:00 UTC:
 
 Disk active data at the time: 10,236,661 bytes. Free-plan allowances we measured at the start of
 the project: 5 disks, 1,000 serverless tool calls, 1 hour sandbox compute per month. One disk and
-20 calls were used, so the whole run fit inside the free plan and the billed total was $0.00.
+23 calls were used, so the whole run fit inside the free plan and the billed total was $0.00.
+The count is the provider's own meter, read from `GET /api/billing/usage` on 2026-12-13 after the
+last run; every call in the window fell on that day.
 
 ## Dataset
 
